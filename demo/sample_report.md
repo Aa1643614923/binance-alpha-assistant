@@ -1,45 +1,45 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-11-29T19:01:40.215172+00:00
+- 生成时间：2026-11-30T01:15:53.970846+00:00
 - 四倍分代币数：5
-- 四倍分 24h 总成交额：881083436.16
+- 四倍分 24h 总成交额：881078912.02
 - 成交额口径：alpha_trade_quote_volume_sum
 - 估算参与人数：107449（按 8200 / 人）
 
 ## 四倍分代币
 
-- B2 | Alpha Trade 成交额 880549376.68 | 列表口径 928173.40 | 涨跌 -3.02% | 振幅 6.45% | 估算人数 107384
-- RAVE | Alpha Trade 成交额 304305.16 | 列表口径 1643407.48 | 涨跌 6.06% | 振幅 11.01% | 估算人数 37
-- ON | Alpha Trade 成交额 148596.53 | 列表口径 821297.02 | 涨跌 4.99% | 振幅 13.19% | 估算人数 18
-- ZEST | Alpha Trade 成交额 61298.19 | 列表口径 428571.01 | 涨跌 2.68% | 振幅 5.25% | 估算人数 7
-- STBL | Alpha Trade 成交额 19859.60 | 列表口径 636794.83 | 涨跌 0.99% | 振幅 4.84% | 估算人数 2
+- B2 | Alpha Trade 成交额 880532560.70 | 列表口径 990473.21 | 涨跌 -3.44% | 振幅 5.98% | 估算人数 107382
+- RAVE | Alpha Trade 成交额 295797.06 | 列表口径 1694952.93 | 涨跌 4.73% | 振幅 9.39% | 估算人数 36
+- ON | Alpha Trade 成交额 177504.66 | 列表口径 973653.97 | 涨跌 10.58% | 振幅 13.58% | 估算人数 22
+- ZEST | Alpha Trade 成交额 64964.10 | 列表口径 475032.80 | 涨跌 1.30% | 振幅 5.25% | 估算人数 8
+- STBL | Alpha Trade 成交额 8085.50 | 列表口径 791923.49 | 涨跌 -0.71% | 振幅 4.84% | 估算人数 1
 
 ## 稳定刷分推荐
 
-- B2 | 分数 55.00 | Alpha Trade 成交额 880549376.68 | 波动 0.32% | 4h 振幅 3.30% | 审计 LOW
-  - Alpha Trade 24h 成交额 880,549,377，流动性 683,139
-  - Alpha 列表口径 24h 成交额 928,173
-  - 短周期波动 0.32%
-  - 4h 振幅 3.30%
+- B2 | 分数 55.00 | Alpha Trade 成交额 880532560.70 | 波动 0.14% | 4h 振幅 1.84% | 审计 LOW
+  - Alpha Trade 24h 成交额 880,532,561，流动性 679,010
+  - Alpha 列表口径 24h 成交额 990,473
+  - 短周期波动 0.14%
+  - 4h 振幅 1.84%
   - 审计风险 LOW
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：230
-- FIGHT / FIGHTUSDT | 24h 涨跌 208.27% | 资金费率 28.48 bps | 5m 持仓变化 0.32% | 建议通知
-- EVAA / EVAAUSDT | 24h 涨跌 131.00% | 资金费率 7.99 bps | 5m 持仓变化 0.17% | 建议通知
-- BULLA / BULLAUSDT | 24h 涨跌 12.80% | 资金费率 24.17 bps | 5m 持仓变化 0.04% | 建议通知
-- MMT / MMTUSDT | 24h 涨跌 5.16% | 资金费率 -28.97 bps | 5m 持仓变化 -0.17% | 建议通知
-- ROBO / ROBOUSDT | 24h 涨跌 33.34% | 资金费率 -1.86 bps | 5m 持仓变化 -1.22% | 建议通知
-- ESP / ESPUSDT | 24h 涨跌 9.95% | 资金费率 -24.83 bps | 5m 持仓变化 -0.02% | 建议通知
-- GRVT / GRVTUSDT | 24h 涨跌 -31.22% | 资金费率 -4.93 bps | 5m 持仓变化 -0.28% | 建议通知
-- CFG / CFGUSDT | 24h 涨跌 4.91% | 资金费率 -25.44 bps | 5m 持仓变化 0.01% | 建议通知
+- FIGHT / FIGHTUSDT | 24h 涨跌 421.71% | 资金费率 22.37 bps | 5m 持仓变化 0.24% | 建议通知
+- EVAA / EVAAUSDT | 24h 涨跌 298.54% | 资金费率 22.08 bps | 5m 持仓变化 0.02% | 建议通知
+- EUL / EULUSDT | 24h 涨跌 30.62% | 资金费率 -44.64 bps | 5m 持仓变化 3.25% | 建议通知
+- CFG / CFGUSDT | 24h 涨跌 -11.17% | 资金费率 -56.42 bps | 5m 持仓变化 0.02% | 建议通知
+- GRVT / GRVTUSDT | 24h 涨跌 -32.20% | 资金费率 -14.96 bps | 5m 持仓变化 0.34% | 建议通知
+- YB / YBUSDT | 24h 涨跌 16.25% | 资金费率 -27.62 bps | 5m 持仓变化 0.41% | 建议通知
+- O / OUSDT | 24h 涨跌 -31.68% | 资金费率 0.50 bps | 5m 持仓变化 -0.03% | 建议通知
+- ICNT / ICNTUSDT | 24h 涨跌 30.27% | 资金费率 0.50 bps | 5m 持仓变化 0.01% | 建议通知
 
 ## Alpha 日报
 
 - 官方最新上新关注：Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-11-27)
 - Latest Binance News：SAFU Update: Adjusting Fund Holdings
-- Latest Activities：Binance Alpha Trading Competition: Trade Concrete (CT) and Share $200K Worth of Rewards (2026-11-27)
+- Latest Activities：APAC Exclusive: Shop the Holidays with Binance Pay — Earn Up to 150 USDT Cashback and Enjoy 15% Off on Holiday Shopping
 
 ### 最近 Alpha 上线
 
@@ -64,12 +64,12 @@
 
 ### Latest Activities
 
+- [APAC Exclusive: Shop the Holidays with Binance Pay — Earn Up to 150 USDT Cashback and Enjoy 15% Off on Holiday Shopping](https://www.binance.com/en/support/announcement/detail/acde0dccdaad45268b091f363dc6988c)
+  - This is a general announcement. Products and services referred to here may not be available in your region. T&amp;Cs apply.&nbsp; Fellow Binancians, Binance Pay is excited to laun…
 - [Binance Alpha Trading Competition: Trade Concrete (CT) and Share $200K Worth of Rewards (2026-11-27)](https://www.binance.com/en/support/announcement/detail/e6020e34cae84cb282b9e4dff1e0048c)
   - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians,&nbsp; Binance Wall…
 - [Sub-Affiliate Program: Grow Your Team, Qualify For Up to 5,000 USDC Reward Vouchers](https://www.binance.com/en/support/announcement/detail/312acc8b0a4446fb88d4e7c074e3589d)
   - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance is launchi…
-- [Binance Blockchain Week: Share Your Experience and Celebrate Your Community Hero to Share 1,000 USDC!](https://www.binance.com/en/support/announcement/detail/2bd181fe130a41868e054b959586cb40)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance Blockchain…
 
 ## Warnings
 
