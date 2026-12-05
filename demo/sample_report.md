@@ -1,46 +1,46 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-12-05T05:42:42.139234+00:00
+- 生成时间：2026-12-05T14:44:06.031550+00:00
 - 四倍分代币数：7
-- 四倍分 24h 总成交额：677484746.32
+- 四倍分 24h 总成交额：685946001.98
 - 成交额口径：alpha_trade_quote_volume_sum
-- 估算参与人数：82620（按 8200 / 人）
+- 估算参与人数：83652（按 8200 / 人）
 
 ## 四倍分代币
 
-- B2 | Alpha Trade 成交额 676114762.98 | 列表口径 3378925.54 | 涨跌 -12.49% | 振幅 24.95% | 估算人数 82453
-- TAKE | Alpha Trade 成交额 405514.64 | 列表口径 1778337.07 | 涨跌 1.24% | 振幅 58.16% | 估算人数 49
-- RAVE | Alpha Trade 成交额 381067.46 | 列表口径 3239460.65 | 涨跌 -33.88% | 振幅 63.07% | 估算人数 46
-- AIA | Alpha Trade 成交额 273379.11 | 列表口径 2324072.54 | 涨跌 -25.81% | 振幅 73.69% | 估算人数 33
-- ON | Alpha Trade 成交额 161496.97 | 列表口径 1591204.23 | 涨跌 -15.29% | 振幅 33.27% | 估算人数 20
-- ZEST | Alpha Trade 成交额 123450.09 | 列表口径 1170437.33 | 涨跌 -6.87% | 振幅 16.63% | 估算人数 15
-- STBL | Alpha Trade 成交额 25075.07 | 列表口径 2098349.34 | 涨跌 -19.02% | 振幅 32.18% | 估算人数 3
+- B2 | Alpha Trade 成交额 684410256.44 | 列表口径 3832215.68 | 涨跌 -13.72% | 振幅 23.75% | 估算人数 83465
+- TAKE | Alpha Trade 成交额 496190.57 | 列表口径 2221409.12 | 涨跌 -3.61% | 振幅 97.20% | 估算人数 61
+- RAVE | Alpha Trade 成交额 441352.83 | 列表口径 3374465.24 | 涨跌 -33.98% | 振幅 57.69% | 估算人数 54
+- AIA | Alpha Trade 成交额 240226.65 | 列表口径 2184907.30 | 涨跌 -19.41% | 振幅 61.52% | 估算人数 29
+- ZEST | Alpha Trade 成交额 184508.25 | 列表口径 1555729.36 | 涨跌 -8.54% | 振幅 13.35% | 估算人数 23
+- ON | Alpha Trade 成交额 122284.69 | 列表口径 1578869.17 | 涨跌 -19.28% | 振幅 27.77% | 估算人数 15
+- STBL | Alpha Trade 成交额 51182.56 | 列表口径 2557626.39 | 涨跌 -24.28% | 振幅 36.82% | 估算人数 6
 
 ## 稳定刷分推荐
 
-- B2 | 分数 55.00 | Alpha Trade 成交额 676114762.98 | 波动 0.51% | 4h 振幅 7.91% | 审计 LOW
-  - Alpha Trade 24h 成交额 676,114,763，流动性 559,871
-  - Alpha 列表口径 24h 成交额 3,378,926
-  - 短周期波动 0.51%
-  - 4h 振幅 7.91%
+- B2 | 分数 55.00 | Alpha Trade 成交额 684410256.44 | 波动 0.42% | 4h 振幅 3.67% | 审计 LOW
+  - Alpha Trade 24h 成交额 684,410,256，流动性 545,379
+  - Alpha 列表口径 24h 成交额 3,832,216
+  - 短周期波动 0.42%
+  - 4h 振幅 3.67%
   - 审计风险 LOW
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：230
-- BULLA / BULLAUSDT | 24h 涨跌 15.65% | 资金费率 137.41 bps | 5m 持仓变化 0.07% | 建议通知
-- EVAA / EVAAUSDT | 24h 涨跌 -92.11% | 资金费率 -4.64 bps | 5m 持仓变化 1.95% | 建议通知
-- 龙虾 / 龙虾USDT | 24h 涨跌 -45.63% | 资金费率 1.77 bps | 5m 持仓变化 0.26% | 建议通知
-- JCT / JCTUSDT | 24h 涨跌 -45.34% | 资金费率 0.50 bps | 5m 持仓变化 0.29% | 建议通知
-- O / OUSDT | 24h 涨跌 30.31% | 资金费率 6.24 bps | 5m 持仓变化 1.69% | 建议通知
-- LAB / LABUSDT | 24h 涨跌 -38.52% | 资金费率 0.50 bps | 5m 持仓变化 0.65% | 建议通知
-- STABLE / STABLEUSDT | 24h 涨跌 -28.74% | 资金费率 -5.55 bps | 5m 持仓变化 -1.61% | 建议通知
-- MYX / MYXUSDT | 24h 涨跌 -39.05% | 资金费率 0.50 bps | 5m 持仓变化 0.46% | 建议通知
+- BULLA / BULLAUSDT | 24h 涨跌 -88.66% | 资金费率 8.67 bps | 5m 持仓变化 -0.49% | 建议通知
+- EVAA / EVAAUSDT | 24h 涨跌 -72.27% | 资金费率 1.80 bps | 5m 持仓变化 0.54% | 建议通知
+- UAI / UAIUSDT | 24h 涨跌 64.94% | 资金费率 9.37 bps | 5m 持仓变化 0.12% | 建议通知
+- JCT / JCTUSDT | 24h 涨跌 -54.85% | 资金费率 0.50 bps | 5m 持仓变化 -0.70% | 建议通知
+- MEME / MEMEUSDT | 24h 涨跌 20.69% | 资金费率 -29.27 bps | 5m 持仓变化 0.15% | 建议通知
+- O / OUSDT | 24h 涨跌 47.30% | 资金费率 2.80 bps | 5m 持仓变化 -0.08% | 建议通知
+- 龙虾 / 龙虾USDT | 24h 涨跌 -45.63% | 资金费率 2.11 bps | 5m 持仓变化 -0.13% | 建议通知
+- XPL / XPLUSDT | 24h 涨跌 -40.92% | 资金费率 -0.23 bps | 5m 持仓变化 -0.05% | 建议通知
 
 ## Alpha 日报
 
 - 官方最新上新关注：Notice on New Stocks on Binance Stock Trading and Recurring Buy - 2026-12-03
-- Latest Binance News：Binance Will Support the Cash Dividend Distribution of Alphabet Inc. (GOOGL), BitMine Immersion Technologies, Inc. (BMNR), Hewlett Packard Enterprise (HPE) and Taiwan Semiconductor Manufacturing Company Limited (TSM) via bStocks
+- Latest Binance News：Advancing Security Together: Binance’s Initial Post-Quantum Actions and Industry Support Plan
 - Latest Activities：Binance Alpha Trading Competition: Trade Stable (STABLE) and Share $200K Worth of Rewards (2026-12-04)
 
 ### 最近 Alpha 上线
@@ -57,12 +57,12 @@
 
 ### Latest Binance News
 
+- [Advancing Security Together: Binance’s Initial Post-Quantum Actions and Industry Support Plan](https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a)
+  - This is a general announcement. Products and services referred to here may not be available in your region.&nbsp; Technology companies have recently shared their views on how AI d…
 - [Binance Will Support the Cash Dividend Distribution of Alphabet Inc. (GOOGL), BitMine Immersion Technologies, Inc. (BMNR), Hewlett Packard Enterprise (HPE) and Taiwan Semiconductor Manufacturing Company Limited (TSM) via bStocks](https://www.binance.com/en/support/announcement/detail/a565007f5e9d42c28c4fd79608282b5a)
   - This is a general announcement. Products and services referred to here may not be available in your region. bStocks are offered through an Approved Prospectus in the ADGM and are…
 - [Africa Exclusive: Enjoy Zero Fees on Eligible USDC Trading Pairs on Binance P2P](https://www.binance.com/en/support/announcement/detail/54edde2b27e0413dafaa7048a7cd593d)
   - This is a general announcement. Products and services mentioned here may not be available in your region. Fellow Binancians, We're excited to launch a limited-time zero-fee tradin…
-- [Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-12-04)](https://www.binance.com/en/support/announcement/detail/9d581e30913a49088a2548fc81ca66f0)
-  - This is a general Binance Exchange Notice. Products and services referred to here may not be available in your region. Fellow Binancians, In order to increase market liquidity and…
 
 ### Latest Activities
 
