@@ -1,53 +1,53 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-12-07T10:53:29.068134+00:00
+- 生成时间：2026-12-08T00:18:34.640694+00:00
 - 四倍分代币数：7
-- 四倍分 24h 总成交额：683046069.91
+- 四倍分 24h 总成交额：693391675.38
 - 成交额口径：alpha_trade_quote_volume_sum
-- 估算参与人数：83298（按 8200 / 人）
+- 估算参与人数：84560（按 8200 / 人）
 
 ## 四倍分代币
 
-- B2 | Alpha Trade 成交额 682101270.71 | 列表口径 4661704.43 | 涨跌 26.06% | 振幅 39.82% | 估算人数 83183
-- RAVE | Alpha Trade 成交额 516300.41 | 列表口径 3627979.79 | 涨跌 28.81% | 振幅 35.99% | 估算人数 63
-- TAKE | Alpha Trade 成交额 202612.90 | 列表口径 1108091.04 | 涨跌 -27.13% | 振幅 53.65% | 估算人数 25
-- ON | Alpha Trade 成交额 99401.44 | 列表口径 1039037.18 | 涨跌 9.09% | 振幅 12.15% | 估算人数 12
-- AIA | Alpha Trade 成交额 80299.97 | 列表口径 844280.86 | 涨跌 7.69% | 振幅 12.73% | 估算人数 10
-- STBL | Alpha Trade 成交额 31102.13 | 列表口径 1101477.53 | 涨跌 -0.43% | 振幅 7.68% | 估算人数 4
-- ZEST | Alpha Trade 成交额 15082.35 | 列表口径 349934.80 | 涨跌 -2.11% | 振幅 10.75% | 估算人数 2
+- B2 | Alpha Trade 成交额 692078425.92 | 列表口径 4992077.02 | 涨跌 18.95% | 振幅 30.35% | 估算人数 84400
+- TAKE | Alpha Trade 成交额 689473.46 | 列表口径 2888394.23 | 涨跌 -39.60% | 振幅 103.27% | 估算人数 84
+- RAVE | Alpha Trade 成交额 395579.26 | 列表口径 2588647.74 | 涨跌 5.78% | 振幅 15.58% | 估算人数 48
+- ZEST | Alpha Trade 成交额 86972.44 | 列表口径 740047.29 | 涨跌 7.84% | 振幅 17.97% | 估算人数 11
+- ON | Alpha Trade 成交额 74036.55 | 列表口径 771655.89 | 涨跌 7.31% | 振幅 9.61% | 估算人数 9
+- AIA | Alpha Trade 成交额 43250.60 | 列表口径 1227947.95 | 涨跌 9.89% | 振幅 20.26% | 估算人数 5
+- STBL | Alpha Trade 成交额 23937.14 | 列表口径 1643574.23 | 涨跌 -2.18% | 振幅 8.67% | 估算人数 3
 
 ## 稳定刷分推荐
 
-- RAVE | 分数 75.00 | Alpha Trade 成交额 516300.41 | 波动 0.86% | 4h 振幅 6.93% | 审计 LOW
-  - Alpha Trade 24h 成交额 516,300，流动性 841,568
-  - Alpha 列表口径 24h 成交额 3,627,980
-  - 短周期波动 0.86%
-  - 4h 振幅 6.93%
+- B2 | 分数 100.00 | Alpha Trade 成交额 692078425.92 | 波动 0.37% | 4h 振幅 4.39% | 审计 LOW
+  - Alpha Trade 24h 成交额 692,078,426，流动性 606,831
+  - Alpha 列表口径 24h 成交额 4,992,077
+  - 短周期波动 0.37%
+  - 4h 振幅 4.39%
   - 审计风险 LOW
-- B2 | 分数 35.00 | Alpha Trade 成交额 682101270.71 | 波动 1.91% | 4h 振幅 14.76% | 审计 LOW
-  - Alpha Trade 24h 成交额 682,101,271，流动性 610,816
-  - Alpha 列表口径 24h 成交额 4,661,704
-  - 短周期波动 1.91%
-  - 4h 振幅 14.76%
+- TAKE | 分数 10.00 | Alpha Trade 成交额 689473.46 | 波动 1.05% | 4h 振幅 10.70% | 审计 LOW
+  - Alpha Trade 24h 成交额 689,473，流动性 275,331
+  - Alpha 列表口径 24h 成交额 2,888,394
+  - 短周期波动 1.05%
+  - 4h 振幅 10.70%
   - 审计风险 LOW
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：230
-- SAPIEN / SAPIENUSDT | 24h 涨跌 16.84% | 资金费率 -122.72 bps | 5m 持仓变化 -2.31% | 建议通知
-- POWER / POWERUSDT | 24h 涨跌 115.34% | 资金费率 6.85 bps | 5m 持仓变化 1.70% | 建议通知
-- ERA / ERAUSDT | 24h 涨跌 23.78% | 资金费率 -31.52 bps | 5m 持仓变化 -3.73% | 建议通知
-- ZETA / ZETAUSDT | 24h 涨跌 41.98% | 资金费率 0.57 bps | 5m 持仓变化 1.52% | 建议通知
-- SKYAI / SKYAIUSDT | 24h 涨跌 41.54% | 资金费率 2.72 bps | 5m 持仓变化 -0.08% | 建议通知
-- PIEVERSE / PIEVERSEUSDT | 24h 涨跌 32.42% | 资金费率 3.50 bps | 5m 持仓变化 0.21% | 建议通知
-- ESP / ESPUSDT | 24h 涨跌 31.52% | 资金费率 -3.19 bps | 5m 持仓变化 -0.21% | 建议通知
-- ELSA / ELSAUSDT | 24h 涨跌 27.41% | 资金费率 3.24 bps | 5m 持仓变化 0.11% | 建议通知
+- TAKE / TAKEUSDT | 24h 涨跌 -40.12% | 资金费率 0.50 bps | 5m 持仓变化 0.49% | 建议通知
+- ZETA / ZETAUSDT | 24h 涨跌 31.36% | 资金费率 0.50 bps | 5m 持仓变化 0.45% | 建议通知
+- BLESS / BLESSUSDT | 24h 涨跌 25.55% | 资金费率 4.54 bps | 5m 持仓变化 -0.70% | 建议通知
+- SKYAI / SKYAIUSDT | 24h 涨跌 28.51% | 资金费率 0.50 bps | 5m 持仓变化 -0.00% | 建议通知
+- M / MUSDT | 24h 涨跌 27.80% | 资金费率 0.50 bps | 5m 持仓变化 -0.04% | 建议通知
+- SAPIEN / SAPIENUSDT | 24h 涨跌 9.61% | 资金费率 -13.35 bps | 5m 持仓变化 -0.09% | 建议通知
+- FIGHT / FIGHTUSDT | 24h 涨跌 16.82% | 资金费率 4.83 bps | 5m 持仓变化 0.03% | 建议通知
+- BTW / BTWUSDT | 24h 涨跌 -15.61% | 资金费率 -4.19 bps | 5m 持仓变化 -0.04% | 建议通知
 
 ## Alpha 日报
 
 - 官方最新上新关注：Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)
 - Latest Binance News：Advancing Security Together: Binance’s Initial Post-Quantum Actions and Industry Support Plan
-- Latest Activities：Word of the Day: Test Your Knowledge on “Hong Kong Stocks on Binance ” to Unlock BNB Rewards!
+- Latest Activities：Binance KOL Introduction Program Season 3: Introduce KOLs and Earn Up to 8,000 USDC
 
 ### 最近 Alpha 上线
 
@@ -72,12 +72,12 @@
 
 ### Latest Activities
 
+- [Binance KOL Introduction Program Season 3: Introduce KOLs and Earn Up to 8,000 USDC](https://www.binance.com/en/support/announcement/detail/438d392f92a84049ad03fb4bfa99ebc5)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, The Binance KOL In…
 - [Word of the Day: Test Your Knowledge on “Hong Kong Stocks on Binance ” to Unlock BNB Rewards!](https://www.binance.com/en/support/announcement/detail/5cc98c2c05994a828b152be4232a3913)
   - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Disclaimer: This is not available for…
 - [Binance Alpha Trading Competition: Trade Stable (STABLE) and Share $200K Worth of Rewards (2026-12-04)](https://www.binance.com/en/support/announcement/detail/4ec36818b36c4498948ff12d5bdb6932)
   - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancians, Binance Wallet is excite…
-- [Zero Gas Fees for a Limited Time on Binance Wallet Gacha](https://www.binance.com/en/support/announcement/detail/90c242c3c6ae43aa923ddb6ab370868f)
-  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancia…
 
 ## Warnings
 
