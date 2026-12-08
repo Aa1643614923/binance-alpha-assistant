@@ -1,52 +1,52 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-12-08T11:02:00.643093+00:00
+- 生成时间：2026-12-08T22:19:12.658665+00:00
 - 四倍分代币数：7
-- 四倍分 24h 总成交额：786452609.53
+- 四倍分 24h 总成交额：785249605.08
 - 成交额口径：alpha_trade_quote_volume_sum
-- 估算参与人数：95909（按 8200 / 人）
+- 估算参与人数：95762（按 8200 / 人）
 
 ## 四倍分代币
 
-- B2 | Alpha Trade 成交额 785009186.23 | 列表口径 2199763.12 | 涨跌 -0.38% | 振幅 8.71% | 估算人数 95733
-- TAKE | Alpha Trade 成交额 885745.30 | 列表口径 3309480.70 | 涨跌 15.21% | 振幅 91.98% | 估算人数 108
-- ZEST | Alpha Trade 成交额 216891.79 | 列表口径 1931521.96 | 涨跌 25.41% | 振幅 41.01% | 估算人数 26
-- RAVE | Alpha Trade 成交额 150700.90 | 列表口径 1378439.56 | 涨跌 3.70% | 振幅 11.65% | 估算人数 18
-- ON | Alpha Trade 成交额 136376.23 | 列表口径 682887.46 | 涨跌 6.99% | 振幅 12.16% | 估算人数 17
-- AIA | Alpha Trade 成交额 43023.60 | 列表口径 1176736.95 | 涨跌 4.72% | 振幅 17.50% | 估算人数 5
-- STBL | Alpha Trade 成交额 10685.48 | 列表口径 1728096.35 | 涨跌 1.69% | 振幅 8.67% | 估算人数 1
+- B2 | Alpha Trade 成交额 784154529.06 | 列表口径 2556213.28 | 涨跌 1.30% | 振幅 12.30% | 估算人数 95629
+- TAKE | Alpha Trade 成交额 548162.95 | 列表口径 5617692.68 | 涨跌 24.43% | 振幅 77.13% | 估算人数 67
+- ZEST | Alpha Trade 成交额 215757.24 | 列表口径 2683558.18 | 涨跌 24.97% | 振幅 25.81% | 估算人数 26
+- ON | Alpha Trade 成交额 161678.89 | 列表口径 666826.85 | 涨跌 5.09% | 振幅 9.11% | 估算人数 20
+- RAVE | Alpha Trade 成交额 116859.72 | 列表口径 1021159.21 | 涨跌 0.34% | 振幅 10.18% | 估算人数 14
+- STBL | Alpha Trade 成交额 32744.41 | 列表口径 1417489.08 | 涨跌 8.62% | 振幅 14.89% | 估算人数 4
+- AIA | Alpha Trade 成交额 19872.81 | 列表口径 626091.70 | 涨跌 0.52% | 振幅 9.81% | 估算人数 2
 
 ## 稳定刷分推荐
 
-- B2 | 分数 100.00 | Alpha Trade 成交额 785009186.23 | 波动 0.18% | 4h 振幅 1.37% | 审计 LOW
-  - Alpha Trade 24h 成交额 785,009,186，流动性 603,999
-  - Alpha 列表口径 24h 成交额 2,199,763
-  - 短周期波动 0.18%
-  - 4h 振幅 1.37%
+- B2 | 分数 100.00 | Alpha Trade 成交额 784154529.06 | 波动 0.29% | 4h 振幅 3.35% | 审计 LOW
+  - Alpha Trade 24h 成交额 784,154,529，流动性 604,877
+  - Alpha 列表口径 24h 成交额 2,556,213
+  - 短周期波动 0.29%
+  - 4h 振幅 3.35%
   - 审计风险 LOW
-- TAKE | 分数 10.00 | Alpha Trade 成交额 885745.30 | 波动 1.83% | 4h 振幅 21.78% | 审计 LOW
-  - Alpha Trade 24h 成交额 885,745，流动性 316,898
-  - Alpha 列表口径 24h 成交额 3,309,481
-  - 短周期波动 1.83%
-  - 4h 振幅 21.78%
+- TAKE | 分数 10.00 | Alpha Trade 成交额 548162.95 | 波动 0.43% | 4h 振幅 4.77% | 审计 LOW
+  - Alpha Trade 24h 成交额 548,163，流动性 300,880
+  - Alpha 列表口径 24h 成交额 5,617,693
+  - 短周期波动 0.43%
+  - 4h 振幅 4.77%
   - 审计风险 LOW
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：230
-- ZETA / ZETAUSDT | 24h 涨跌 119.58% | 资金费率 0.50 bps | 5m 持仓变化 -0.20% | 建议通知
-- EDEN / EDENUSDT | 24h 涨跌 69.90% | 资金费率 0.50 bps | 5m 持仓变化 -1.19% | 建议通知
-- STAR / STARUSDT | 24h 涨跌 43.40% | 资金费率 1.93 bps | 5m 持仓变化 -0.46% | 建议通知
-- BOT / BOTUSDT | 24h 涨跌 0.86% | 资金费率 -39.55 bps | 5m 持仓变化 -0.00% | 继续观察
-- LYN / LYNUSDT | 24h 涨跌 23.27% | 资金费率 13.75 bps | 5m 持仓变化 -0.27% | 建议通知
-- H / HUSDT | 24h 涨跌 33.06% | 资金费率 0.94 bps | 5m 持仓变化 -0.69% | 建议通知
-- H / HUSDT | 24h 涨跌 33.06% | 资金费率 0.94 bps | 5m 持仓变化 -0.69% | 建议通知
-- POWER / POWERUSDT | 24h 涨跌 -25.22% | 资金费率 4.65 bps | 5m 持仓变化 0.00% | 建议通知
+- EDEN / EDENUSDT | 24h 涨跌 120.39% | 资金费率 -0.18 bps | 5m 持仓变化 0.12% | 建议通知
+- ZETA / ZETAUSDT | 24h 涨跌 6.88% | 资金费率 -44.11 bps | 5m 持仓变化 0.29% | 建议通知
+- STAR / STARUSDT | 24h 涨跌 57.08% | 资金费率 0.50 bps | 5m 持仓变化 0.11% | 建议通知
+- TRUST / TRUSTUSDT | 24h 涨跌 47.62% | 资金费率 0.50 bps | 5m 持仓变化 -0.33% | 建议通知
+- KOMA / KOMAUSDT | 24h 涨跌 5.27% | 资金费率 41.76 bps | 5m 持仓变化 -0.01% | 继续观察
+- POWER / POWERUSDT | 24h 涨跌 -29.21% | 资金费率 4.67 bps | 5m 持仓变化 -0.03% | 建议通知
+- AGT / AGTUSDT | 24h 涨跌 24.69% | 资金费率 7.58 bps | 5m 持仓变化 0.08% | 建议通知
+- SAPIEN / SAPIENUSDT | 24h 涨跌 12.39% | 资金费率 -15.92 bps | 5m 持仓变化 -0.32% | 建议通知
 
 ## Alpha 日报
 
 - 官方最新上新关注：Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09
-- Latest Binance News：Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-12-09)
+- Latest Binance News：Introducing Strategy Hub on Binance AI Pro
 - Latest Activities：Binance Alpha Trading Competition: Trade Billions Network (BILL) and Share $200K Worth of Rewards (2026-12-08)
 
 ### 最近 Alpha 上线
@@ -63,12 +63,12 @@
 
 ### Latest Binance News
 
+- [Introducing Strategy Hub on Binance AI Pro](https://www.binance.com/en/support/announcement/detail/03177aaff93747d1ab3bcb61cfc45c13)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancians, Binance is excited to an…
 - [Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-12-09)](https://www.binance.com/en/support/announcement/detail/09f67956f86949e886ab5f0d56c70050)
   - This is a general Binance Exchange Notice. Products and services referred to here may not be available in your region. Fellow Binancians, In order to increase market liquidity and…
 - [Contract Size Adjustment Completion Time of USDⓈ-Margined SNXXUSDT Perpetual Contract Will Be Postponed (2026-12-08)](https://www.binance.com/en/support/announcement/detail/ff5b128950214e5bb78bc000f5c6cd44)
   - Fellow Binancians, Binance Futures will complete the contract size adjustment of USDⓈ-Margined SNXXUSDT Perpetual Contract at 2026-12-08 02:30 (UTC) . There will be a cancel-only…
-- [Binance Earn Updates Featured ETF: Go Beyond Cash Management to Diversified Growth and More](https://www.binance.com/en/support/announcement/detail/7dbe82dfa015429dacd98dfb89954d94)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance Earn is pl…
 
 ### Latest Activities
 
