@@ -1,86 +1,86 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-12-09T21:56:54.179800+00:00
+- 生成时间：2026-12-10T10:17:01.169272+00:00
 - 四倍分代币数：8
-- 四倍分 24h 总成交额：757394905.91
+- 四倍分 24h 总成交额：770930370.90
 - 成交额口径：alpha_trade_quote_volume_sum
-- 估算参与人数：92365（按 8200 / 人）
+- 估算参与人数：94016（按 8200 / 人）
 
 ## 四倍分代币
 
-- B2 | Alpha Trade 成交额 745523874.58 | 列表口径 1927085.98 | 涨跌 1.93% | 振幅 7.45% | 估算人数 90918
-- STRN | Alpha Trade 成交额 11059533.17 | 列表口径 71959491.80 | 涨跌 44.64% | 振幅 342.94% | 估算人数 1349
-- ZEST | Alpha Trade 成交额 442233.25 | 列表口径 2827343.87 | 涨跌 -5.56% | 振幅 30.76% | 估算人数 54
-- TAKE | Alpha Trade 成交额 129189.09 | 列表口径 411427.85 | 涨跌 7.29% | 振幅 18.17% | 估算人数 16
-- ON | Alpha Trade 成交额 102675.71 | 列表口径 464023.06 | 涨跌 -4.84% | 振幅 9.79% | 估算人数 13
-- RAVE | Alpha Trade 成交额 84883.03 | 列表口径 903638.00 | 涨跌 -3.40% | 振幅 9.94% | 估算人数 10
-- STBL | Alpha Trade 成交额 33546.06 | 列表口径 908774.83 | 涨跌 3.41% | 振幅 8.24% | 估算人数 4
-- AIA | Alpha Trade 成交额 18971.03 | 列表口径 534788.79 | 涨跌 -3.20% | 振幅 12.87% | 估算人数 2
+- B2 | Alpha Trade 成交额 750155279.59 | 列表口径 1464131.71 | 涨跌 -1.28% | 振幅 4.10% | 估算人数 91482
+- STRN | Alpha Trade 成交额 20307579.17 | 列表口径 122815726.23 | 涨跌 54.30% | 振幅 342.94% | 估算人数 2477
+- ZEST | Alpha Trade 成交额 239925.33 | 列表口径 1440832.62 | 涨跌 2.78% | 振幅 11.15% | 估算人数 29
+- ON | Alpha Trade 成交额 76124.59 | 列表口径 565315.86 | 涨跌 -1.92% | 振幅 7.05% | 估算人数 9
+- RAVE | Alpha Trade 成交额 59712.95 | 列表口径 854071.43 | 涨跌 -4.59% | 振幅 24.56% | 估算人数 7
+- TAKE | Alpha Trade 成交额 53979.22 | 列表口径 323008.12 | 涨跌 -6.27% | 振幅 16.37% | 估算人数 7
+- STBL | Alpha Trade 成交额 20799.25 | 列表口径 851911.71 | 涨跌 3.69% | 振幅 5.70% | 估算人数 3
+- AIA | Alpha Trade 成交额 16970.82 | 列表口径 521925.73 | 涨跌 -4.71% | 振幅 6.69% | 估算人数 2
 
 ## 稳定刷分推荐
 
-- B2 | 分数 80.00 | Alpha Trade 成交额 745523874.58 | 波动 0.27% | 4h 振幅 3.57% | 审计 LOW
-  - Alpha Trade 24h 成交额 745,523,875，流动性 616,515
-  - Alpha 列表口径 24h 成交额 1,927,086
-  - 短周期波动 0.27%
-  - 4h 振幅 3.57%
+- B2 | 分数 80.00 | Alpha Trade 成交额 750155279.59 | 波动 0.33% | 4h 振幅 2.39% | 审计 LOW
+  - Alpha Trade 24h 成交额 750,155,280，流动性 610,326
+  - Alpha 列表口径 24h 成交额 1,464,132
+  - 短周期波动 0.33%
+  - 4h 振幅 2.39%
   - 审计风险 LOW
-- STRN | 分数 26.00 | Alpha Trade 成交额 11059533.17 | 波动 1.25% | 4h 振幅 10.83% | 审计 MID
-  - Alpha Trade 24h 成交额 11,059,533，流动性 1,467,285
-  - Alpha 列表口径 24h 成交额 71,959,492
-  - 短周期波动 1.25%
-  - 4h 振幅 10.83%
+- STRN | 分数 26.00 | Alpha Trade 成交额 20307579.17 | 波动 1.02% | 4h 振幅 11.50% | 审计 MID
+  - Alpha Trade 24h 成交额 20,307,579，流动性 1,542,490
+  - Alpha 列表口径 24h 成交额 122,815,726
+  - 短周期波动 1.02%
+  - 4h 振幅 11.50%
   - 审计风险 MID
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：230
-- KAT / KATUSDT | 24h 涨跌 21.80% | 资金费率 -61.59 bps | 5m 持仓变化 4.17% | 建议通知
-- ALLO / ALLOUSDT | 24h 涨跌 53.17% | 资金费率 -2.07 bps | 5m 持仓变化 0.21% | 建议通知
-- ZETA / ZETAUSDT | 24h 涨跌 -30.94% | 资金费率 0.12 bps | 5m 持仓变化 -0.48% | 建议通知
-- EDEN / EDENUSDT | 24h 涨跌 23.61% | 资金费率 0.50 bps | 5m 持仓变化 -0.23% | 建议通知
-- SKYAI / SKYAIUSDT | 24h 涨跌 25.66% | 资金费率 0.57 bps | 5m 持仓变化 -0.01% | 建议通知
-- TRUST / TRUSTUSDT | 24h 涨跌 16.61% | 资金费率 6.67 bps | 5m 持仓变化 0.11% | 建议通知
-- BMT / BMTUSDT | 24h 涨跌 9.51% | 资金费率 -14.30 bps | 5m 持仓变化 -0.24% | 建议通知
-- FIGHT / FIGHTUSDT | 24h 涨跌 19.43% | 资金费率 2.62 bps | 5m 持仓变化 -0.00% | 建议通知
+- LA / LAUSDT | 24h 涨跌 5.43% | 资金费率 -81.70 bps | 5m 持仓变化 -0.29% | 建议通知
+- BTW / BTWUSDT | 24h 涨跌 31.64% | 资金费率 -4.07 bps | 5m 持仓变化 0.05% | 建议通知
+- EDEN / EDENUSDT | 24h 涨跌 33.04% | 资金费率 -0.34 bps | 5m 持仓变化 -0.05% | 建议通知
+- FF / FFUSDT | 24h 涨跌 -23.48% | 资金费率 -1.06 bps | 5m 持仓变化 0.03% | 建议通知
+- KAT / KATUSDT | 24h 涨跌 -15.88% | 资金费率 -6.63 bps | 5m 持仓变化 -0.06% | 建议通知
+- ALLO / ALLOUSDT | 24h 涨跌 16.10% | 资金费率 -2.09 bps | 5m 持仓变化 0.29% | 建议通知
+- SKYAI / SKYAIUSDT | 24h 涨跌 19.25% | 资金费率 0.50 bps | 5m 持仓变化 0.13% | 建议通知
+- O / OUSDT | 24h 涨跌 -19.69% | 资金费率 1.41 bps | 5m 持仓变化 0.01% | 建议通知
 
 ## Alpha 日报
 
 - 过去 72 小时新增 Alpha 代币 1 个，其中四倍分 1 个。
-- 官方最新上新关注：Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09
-- Latest Binance News：Binance Will Support Cypherpunk Technologies (CYPH) 1-for-10 Reverse Stock Split via bStocks
-- Latest Activities：Binance VIP: Climb VIP Tiers for a Chance to Play Golf With A Pro in Dubai
+- 官方最新上新关注：Binance Will Resume Listing of Predict (PREDICT)
+- Latest Binance News：Notice on ADR Fees for U.S. Stocks on Binance Stock Trading - November 2026
+- Latest Activities：Binance Treats: Hit Targets on Binance Futures and Share 100,000 USDC Rewards!
 
 ### 最近 Alpha 上线
 
-- STRN | 4x | 上线 2026-12-09T11:00:00+00:00 | 24h 成交额 71959491.80
+- STRN | 4x | 上线 2026-12-09T11:00:00+00:00 | 24h 成交额 122815726.23
 
 ### New Cryptocurrency Listing
 
+- [Binance Will Resume Listing of Predict (PREDICT)](https://www.binance.com/en/support/announcement/detail/4fb175c80b8240c2aa9155c2d0ee3db2)
+  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region.&nbsp; Fellow Binancians, The new trading st…
+- [Binance Adds New JPY Spot Trading Pairs and Launches Zero Maker Fee Promotion - 2026-12-14](https://www.binance.com/en/support/announcement/detail/b267fc0660104973be898182153a9b5d)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians, To expand the list of trading choices offered on Bin…
 - [Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-09](https://www.binance.com/en/support/announcement/detail/f06c83e4cb8c49b49920120335584004)
   - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region.&nbsp; Disclaimer: bStocks are offered throu…
-- [Binance Exchange Adds New Costco, Xiaomi Corp and Zhongji Innolight Co Ltd bStocks Trading Pairs on Binance Spot/Convert - 2026-12-09](https://www.binance.com/en/support/announcement/detail/153f84a0fadc4700aa48f1725ad164f9)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, To expand the list…
-- [Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-08)](https://www.binance.com/en/support/announcement/detail/13229760a8d2412eb063f6005c3229f8)
-  - This is a general Binance Exchange Notice and a Notice for the purposes of the Clearing Rules . Products and services referred to here may not be available in your region. Fellow…
 
 ### Latest Binance News
 
+- [Notice on ADR Fees for U.S. Stocks on Binance Stock Trading - November 2026](https://www.binance.com/en/support/announcement/detail/484d9e81efcb4ec79deebc7a6df90137)
+  - This is a general announcement. Products and services referred to here may not be available in your region.&nbsp; Fellow Binancians, Binance would like to inform users of the appl…
+- [Updates on Tick Size for Spot Trading Pairs (2026-12-17)](https://www.binance.com/en/support/announcement/detail/136f661ee4fa45d2992fafc8156ab8ef)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians, In order to increase market liquidity and improve tr…
 - [Binance Will Support Cypherpunk Technologies (CYPH) 1-for-10 Reverse Stock Split via bStocks](https://www.binance.com/en/support/announcement/detail/c1772bbe1c894676848286c854ce89f8)
   - This is a general announcement. Products and services referred to here may not be available in your region. bStocks are offered through an Approved Prospectus in the ADGM and are…
-- [Binance Futures Will Adjust The Contract Size of USDⓈ-Margined CYPHUSDT Perpetual Contract (2026-12-11)](https://www.binance.com/en/support/announcement/detail/d7a62e6433ef42158d4ada6648c3ba3d)
-  - Fellow Binancians, Binance Futures will adjust the Contract Size of USDⓈ-Margined CYPHUSDT Perpetual Contract commencing at 2026-12-11 01:00 (UTC) due to reverse share splits of t…
-- [Binance Expands Cross-Border Transfers Across Africa with Send Money via Crypto](https://www.binance.com/en/support/announcement/detail/671d5b11675f446b871960f7423a8521)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance is excited…
 
 ### Latest Activities
 
-- [Binance VIP: Climb VIP Tiers for a Chance to Play Golf With A Pro in Dubai](https://www.binance.com/en/support/announcement/detail/a8199869afcb4498bdee473ba2587464)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancians, Binance is launching a V…
-- [Spot Trading Tournament Season 15: Trade to Share Up to 8,000,000 SENT Token Vouchers](https://www.binance.com/en/support/announcement/detail/42161ade98b0410aa927ec09f984810a)
+- [Binance Treats: Hit Targets on Binance Futures and Share 100,000 USDC Rewards!](https://www.binance.com/en/support/announcement/detail/2c2312d75ef946fd896d391214480012)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians, Binance Futures is launching a new promotion for all…
+- [Spot Trading Tournament Season 16: Trade to Share Up to 400 BNB Token Vouchers](https://www.binance.com/en/support/announcement/detail/ed219baf24d3420cac0e15f53d87f4c8)
   - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Disclaimer: This is not available for users…
-- [The On-Chain Trade & Win Campaign Season 8: Now Accessible on Binance Wallet With $100,000 Worth of Rewards](https://www.binance.com/en/support/announcement/detail/71bf973bdbe342b287a2c2e9a3299deb)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, The On-Chain Trade…
+- [Binance Earn: Enjoy Up to 13% APR with KGST Flexible Products – 100,000 KGST Limit Available! (2026-12-12)](https://www.binance.com/en/support/announcement/detail/91f66bdfd608477ba5bead89b24f7953)
+  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancia…
 
 ## Warnings
 
