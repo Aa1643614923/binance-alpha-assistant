@@ -1,52 +1,56 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-12-14T06:28:09.710560+00:00
+- 生成时间：2026-12-15T02:31:28.621891+00:00
 - 四倍分代币数：7
-- 四倍分 24h 总成交额：706681477.07
+- 四倍分 24h 总成交额：679444459.83
 - 成交额口径：alpha_trade_quote_volume_sum
-- 估算参与人数：86181（按 8200 / 人）
+- 估算参与人数：82859（按 8200 / 人）
 
 ## 四倍分代币
 
-- STRN | Alpha Trade 成交额 706305611.50 | 列表口径 19312371.00 | 涨跌 -19.97% | 振幅 42.36% | 估算人数 86135
-- ARIA | Alpha Trade 成交额 192287.19 | 列表口径 2698325.73 | 涨跌 -5.42% | 振幅 9.99% | 估算人数 23
-- TAKE | Alpha Trade 成交额 56868.51 | 列表口径 73480.22 | 涨跌 -0.01% | 振幅 3.71% | 估算人数 7
-- ZEST | Alpha Trade 成交额 54102.54 | 列表口径 344921.41 | 涨跌 -1.44% | 振幅 3.65% | 估算人数 7
-- AIA | Alpha Trade 成交额 31180.98 | 列表口径 547552.81 | 涨跌 8.75% | 振幅 11.97% | 估算人数 4
-- ON | Alpha Trade 成交额 24273.08 | 列表口径 252429.20 | 涨跌 -3.43% | 振幅 5.14% | 估算人数 3
-- STBL | Alpha Trade 成交额 17153.28 | 列表口径 545597.00 | 涨跌 0.66% | 振幅 4.43% | 估算人数 2
+- STRN | Alpha Trade 成交额 677990454.86 | 列表口径 16173974.74 | 涨跌 -13.03% | 振幅 20.59% | 估算人数 82682
+- AIA | Alpha Trade 成交额 1144866.48 | 列表口径 8357128.07 | 涨跌 49.24% | 振幅 65.42% | 估算人数 140
+- ARIA | Alpha Trade 成交额 125773.81 | 列表口径 2552371.91 | 涨跌 -5.09% | 振幅 7.84% | 估算人数 15
+- ON | Alpha Trade 成交额 67127.95 | 列表口径 463036.44 | 涨跌 -4.25% | 振幅 9.42% | 估算人数 8
+- ZEST | Alpha Trade 成交额 66147.19 | 列表口径 646503.86 | 涨跌 -1.28% | 振幅 25.07% | 估算人数 8
+- TAKE | Alpha Trade 成交额 34012.39 | 列表口径 104627.16 | 涨跌 -1.90% | 振幅 5.12% | 估算人数 4
+- STBL | Alpha Trade 成交额 16077.14 | 列表口径 761266.76 | 涨跌 -9.02% | 振幅 11.97% | 估算人数 2
 
 ## 稳定刷分推荐
 
-- STRN | 分数 51.00 | Alpha Trade 成交额 706305611.50 | 波动 0.65% | 4h 振幅 6.04% | 审计 MID
-  - Alpha Trade 24h 成交额 706,305,611，流动性 1,664,564
-  - Alpha 列表口径 24h 成交额 19,312,371
-  - 短周期波动 0.65%
-  - 4h 振幅 6.04%
+- STRN | 分数 96.00 | Alpha Trade 成交额 677990454.86 | 波动 0.58% | 4h 振幅 6.38% | 审计 MID
+  - Alpha Trade 24h 成交额 677,990,455，流动性 1,625,899
+  - Alpha 列表口径 24h 成交额 16,173,975
+  - 短周期波动 0.58%
+  - 4h 振幅 6.38%
   - 审计风险 MID
+- AIA | 分数 10.00 | Alpha Trade 成交额 1144866.48 | 波动 1.03% | 4h 振幅 15.31% | 审计 LOW
+  - Alpha Trade 24h 成交额 1,144,866，流动性 541,170
+  - Alpha 列表口径 24h 成交额 8,357,128
+  - 短周期波动 1.03%
+  - 4h 振幅 15.31%
+  - 审计风险 LOW
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：231
-- TAIKO / TAIKOUSDT | 24h 涨跌 59.26% | 资金费率 -36.87 bps | 5m 持仓变化 0.54% | 建议通知
-- AT / ATUSDT | 24h 涨跌 -59.39% | 资金费率 0.50 bps | 5m 持仓变化 0.21% | 建议通知
-- EDEN / EDENUSDT | 24h 涨跌 50.54% | 资金费率 0.50 bps | 5m 持仓变化 0.61% | 建议通知
-- SAPIEN / SAPIENUSDT | 24h 涨跌 32.61% | 资金费率 -13.03 bps | 5m 持仓变化 0.93% | 建议通知
-- EUL / EULUSDT | 24h 涨跌 3.51% | 资金费率 -24.38 bps | 5m 持仓变化 0.23% | 建议通知
-- BARD / BARDUSDT | 24h 涨跌 -14.36% | 资金费率 -14.09 bps | 5m 持仓变化 -0.10% | 建议通知
-- SKYAI / SKYAIUSDT | 24h 涨跌 28.35% | 资金费率 0.50 bps | 5m 持仓变化 0.11% | 建议通知
-- ICNT / ICNTUSDT | 24h 涨跌 26.50% | 资金费率 0.50 bps | 5m 持仓变化 -0.17% | 建议通知
+- CFG / CFGUSDT | 24h 涨跌 7.64% | 资金费率 -147.48 bps | 5m 持仓变化 -1.63% | 建议通知
+- MEME / MEMEUSDT | 24h 涨跌 17.96% | 资金费率 -104.10 bps | 5m 持仓变化 1.87% | 建议通知
+- MIRA / MIRAUSDT | 24h 涨跌 14.06% | 资金费率 -91.71 bps | 5m 持仓变化 -0.78% | 建议通知
+- MIRA / MIRAUSDT | 24h 涨跌 14.06% | 资金费率 -91.71 bps | 5m 持仓变化 -0.78% | 建议通知
+- O / OUSDT | 24h 涨跌 81.84% | 资金费率 3.26 bps | 5m 持仓变化 -0.03% | 建议通知
+- ERA / ERAUSDT | 24h 涨跌 0.35% | 资金费率 -51.12 bps | 5m 持仓变化 -0.22% | 建议通知
+- BR / BRUSDT | 24h 涨跌 45.13% | 资金费率 2.28 bps | 5m 持仓变化 -0.33% | 建议通知
+- AIA / AIAUSDT | 24h 涨跌 44.24% | 资金费率 0.56 bps | 5m 持仓变化 0.40% | 建议通知
 
 ## Alpha 日报
 
-- 过去 72 小时新增 Alpha 代币 1 个，其中四倍分 0 个。
 - 官方最新上新关注：Binance Will Add Predict (PREDICT) on Earn, Buy Crypto, Convert, VIP Loan, Margin & Futures
-- Latest Binance News：Binance Will Support the Capital Gains Distribution of Direxion Daily MU Bull 2X Shares (MUU) via bStocks
-- Latest Activities：Word of the Day: Test Your Knowledge on “Quantum Security” to Unlock BNB Rewards!
+- Latest Binance News：Updated Special Dividend Funding Amount of EWYUSDT, EWTUSDT and ARTYUSDT Perpetual Contracts Notice
+- Latest Activities：Binance Options: Zero Exercise Fee on Daily Options (2026-12-16)
 
 ### 最近 Alpha 上线
 
-- PREDICT | 1x | 上线 2026-12-11T09:00:00+00:00 | 24h 成交额 5847601.03
 
 ### New Cryptocurrency Listing
 
@@ -59,20 +63,20 @@
 
 ### Latest Binance News
 
+- [Updated Special Dividend Funding Amount of EWYUSDT, EWTUSDT and ARTYUSDT Perpetual Contracts Notice](https://www.binance.com/en/support/announcement/detail/a5c5119fe99245e08d5903f1a9e3073c)
+  - This is a Notice for the purposes of the Clearing Rules . Products and services referred to here may not be available in your region. Fellow Binancians, Below is the updated total…
+- [Notice of Updates on the Special Dividend Funding Amount of EWYUSDT, EWTUSDT and ARTYUSDT Perpetual Contracts](https://www.binance.com/en/support/announcement/detail/838676f930e840e5b8cb5ad4632dd30d)
+  - This is a Notice for the purposes of the Clearing Rules . Products and services referred to here may not be available in your region. Fellow Binancians, As a capital gains distrib…
 - [Binance Will Support the Capital Gains Distribution of Direxion Daily MU Bull 2X Shares (MUU) via bStocks](https://www.binance.com/en/support/announcement/detail/24799231888c4dd8b7321d12d8caa82d)
-  - This is a general announcement. Products and services referred to here may not be available in your region. bStocks are offered through an Approved Prospectus in the ADGM and are…
-- [Binance Pay Brings QR Payments to Indonesia with a Limited-Time 10% Discount for Tourists!](https://www.binance.com/en/support/announcement/detail/2f95ec976d9c465495502540e17aaf05)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance is excited…
-- [Binance Will Support the Capital Gains Distribution of iShares MSCI South Korea ETF (EWY), iShares MSCI Taiwan ETF (EWT), iShares Future AI & Tech ETF (ARTY) via bStocks](https://www.binance.com/en/support/announcement/detail/2f624db7b7af45299cc9701ff3697719)
   - This is a general announcement. Products and services referred to here may not be available in your region. bStocks are offered through an Approved Prospectus in the ADGM and are…
 
 ### Latest Activities
 
-- [Word of the Day: Test Your Knowledge on “Quantum Security” to Unlock BNB Rewards!](https://www.binance.com/en/support/announcement/detail/0e5e97c083c346a6a9fa2dc049477811)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Disclaimer: This is not available for…
-- [South Asia Exclusive Referral Rumble: Invite Friends, Climb the Leaderboard and Share a 15,000 USDC Prize Pool](https://www.binance.com/en/support/announcement/detail/ad32a6578c5a4620971da82736466e42)
-  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancia…
-- [Binance Earn: Enjoy Up to 5% APR with USDC Flexible Products (2026-12-12)](https://www.binance.com/en/support/announcement/detail/011fe5c97d71476881540e49e45aac37)
+- [Binance Options: Zero Exercise Fee on Daily Options (2026-12-16)](https://www.binance.com/en/support/announcement/detail/4c92625b5d8a4d7d894d264a8422435a)
+  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Fellow Binancians, Binance Options is runni…
+- [BALLER SQUAD S1: CHRISTMAS SEASON Is Coming — Team Up, Predict NBA, and Share 30,000 USDT!](https://www.binance.com/en/support/announcement/detail/9cbde00c118743c19a1c3a89925c52ff)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancians, Baller Squad , Binance W…
+- [Binance P2P New User Super Deal: Complete Missions and Share 300,000 USDT in Rewards](https://www.binance.com/en/support/announcement/detail/c68c22c0559c47c1aa0d38556178c7b7)
   - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancia…
 
 ## Warnings
