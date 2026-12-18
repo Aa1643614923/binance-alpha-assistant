@@ -1,48 +1,48 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-12-17T22:53:06.040752+00:00
+- 生成时间：2026-12-18T01:55:38.623447+00:00
 - 四倍分代币数：8
-- 四倍分 24h 总成交额：770255853.21
+- 四倍分 24h 总成交额：775001483.70
 - 成交额口径：alpha_trade_quote_volume_sum
-- 估算参与人数：93934（按 8200 / 人）
+- 估算参与人数：94512（按 8200 / 人）
 
 ## 四倍分代币
 
-- STRN | Alpha Trade 成交额 769201964.50 | 列表口径 16813052.03 | 涨跌 1.72% | 振幅 8.78% | 估算人数 93805
-- GWEI | Alpha Trade 成交额 448183.01 | 列表口径 1003010.49 | 涨跌 -6.76% | 振幅 10.72% | 估算人数 55
-- ZEST | Alpha Trade 成交额 275520.55 | 列表口径 940101.28 | 涨跌 -2.03% | 振幅 14.33% | 估算人数 34
-- TAKE | Alpha Trade 成交额 165854.21 | 列表口径 649579.23 | 涨跌 21.26% | 振幅 37.28% | 估算人数 20
-- ARIA | Alpha Trade 成交额 67461.83 | 列表口径 2206036.19 | 涨跌 -0.16% | 振幅 5.56% | 估算人数 8
-- AIA | Alpha Trade 成交额 59128.75 | 列表口径 748183.23 | 涨跌 0.29% | 振幅 10.38% | 估算人数 7
-- ON | Alpha Trade 成交额 31738.36 | 列表口径 478166.13 | 涨跌 4.42% | 振幅 8.59% | 估算人数 4
-- STBL | Alpha Trade 成交额 6001.99 | 列表口径 666227.49 | 涨跌 1.67% | 振幅 4.93% | 估算人数 1
+- STRN | Alpha Trade 成交额 773948803.97 | 列表口径 17018641.30 | 涨跌 1.08% | 振幅 20.92% | 估算人数 94384
+- GWEI | Alpha Trade 成交额 445465.84 | 列表口径 1027778.18 | 涨跌 -4.65% | 振幅 9.54% | 估算人数 54
+- ZEST | Alpha Trade 成交额 280770.52 | 列表口径 967261.80 | 涨跌 -0.04% | 振幅 14.33% | 估算人数 34
+- TAKE | Alpha Trade 成交额 162808.72 | 列表口径 679513.02 | 涨跌 22.90% | 振幅 37.28% | 估算人数 20
+- ARIA | Alpha Trade 成交额 66940.10 | 列表口径 2307840.65 | 涨跌 -2.17% | 振幅 5.56% | 估算人数 8
+- AIA | Alpha Trade 成交额 55841.10 | 列表口径 753704.83 | 涨跌 -5.75% | 振幅 10.38% | 估算人数 7
+- ON | Alpha Trade 成交额 32626.29 | 列表口径 484024.82 | 涨跌 1.62% | 振幅 8.59% | 估算人数 4
+- STBL | Alpha Trade 成交额 8227.15 | 列表口径 662257.08 | 涨跌 -0.59% | 振幅 4.93% | 估算人数 1
 
 ## 稳定刷分推荐
 
-- STRN | 分数 51.00 | Alpha Trade 成交额 769201964.50 | 波动 0.53% | 4h 振幅 6.38% | 审计 MID
-  - Alpha Trade 24h 成交额 769,201,965，流动性 1,638,650
-  - Alpha 列表口径 24h 成交额 16,813,052
-  - 短周期波动 0.53%
-  - 4h 振幅 6.38%
+- STRN | 分数 51.00 | Alpha Trade 成交额 773948803.97 | 波动 0.66% | 4h 振幅 6.41% | 审计 MID
+  - Alpha Trade 24h 成交额 773,948,804，流动性 1,640,656
+  - Alpha 列表口径 24h 成交额 17,018,641
+  - 短周期波动 0.66%
+  - 4h 振幅 6.41%
   - 审计风险 MID
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：229
-- SIREN / SIRENUSDT | 24h 涨跌 -43.58% | 资金费率 8.46 bps | 5m 持仓变化 -0.20% | 建议通知
-- AKE / AKEUSDT | 24h 涨跌 32.94% | 资金费率 1.14 bps | 5m 持仓变化 -0.23% | 建议通知
-- BOT / BOTUSDT | 24h 涨跌 22.68% | 资金费率 -12.32 bps | 5m 持仓变化 -0.18% | 建议通知
-- RIVER / RIVERUSDT | 24h 涨跌 25.09% | 资金费率 1.91 bps | 5m 持仓变化 0.23% | 建议通知
-- ARX / ARXUSDT | 24h 涨跌 28.67% | 资金费率 0.50 bps | 5m 持仓变化 0.06% | 建议通知
-- BTW / BTWUSDT | 24h 涨跌 4.43% | 资金费率 -19.31 bps | 5m 持仓变化 -0.15% | 建议通知
-- TAKE / TAKEUSDT | 24h 涨跌 21.79% | 资金费率 6.51 bps | 5m 持仓变化 -0.02% | 建议通知
-- CAP / CAPUSDT | 24h 涨跌 -21.77% | 资金费率 2.25 bps | 5m 持仓变化 -0.18% | 建议通知
+- SIREN / SIRENUSDT | 24h 涨跌 -38.58% | 资金费率 12.99 bps | 5m 持仓变化 -0.43% | 建议通知
+- BTW / BTWUSDT | 24h 涨跌 -9.15% | 资金费率 -30.73 bps | 5m 持仓变化 -0.00% | 建议通知
+- AKE / AKEUSDT | 24h 涨跌 28.44% | 资金费率 1.91 bps | 5m 持仓变化 0.96% | 建议通知
+- ARX / ARXUSDT | 24h 涨跌 27.42% | 资金费率 3.58 bps | 5m 持仓变化 0.13% | 建议通知
+- BOT / BOTUSDT | 24h 涨跌 20.96% | 资金费率 -9.45 bps | 5m 持仓变化 -0.64% | 建议通知
+- POWER / POWERUSDT | 24h 涨跌 -23.08% | 资金费率 2.04 bps | 5m 持仓变化 0.20% | 建议通知
+- MIRA / MIRAUSDT | 24h 涨跌 0.53% | 资金费率 -23.52 bps | 5m 持仓变化 0.88% | 建议通知
+- MIRA / MIRAUSDT | 24h 涨跌 0.53% | 资金费率 -23.52 bps | 5m 持仓变化 0.88% | 建议通知
 
 ## Alpha 日报
 
 - 官方最新上新关注：Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)
 - Latest Binance News：Binance Convert and Buy/Sell Now Support Fiat to Fiat Transaction
-- Latest Activities：Hold RLUSD in Any Binance Accounts to Earn Up to 1.3x the Base APR
+- Latest Activities：Monad (MON) Locked Products: Share 349.8 Million MON in APR Rewards
 
 ### 最近 Alpha 上线
 
@@ -67,12 +67,12 @@
 
 ### Latest Activities
 
+- [Monad (MON) Locked Products: Share 349.8 Million MON in APR Rewards](https://www.binance.com/en/support/announcement/detail/2ef96a97faf1409d8573226751d42998)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance Simple Ear…
 - [Hold RLUSD in Any Binance Accounts to Earn Up to 1.3x the Base APR](https://www.binance.com/en/support/announcement/detail/57cb3a4f4c2f43d6bf0641ec6c7f82e8)
   - Disclaimer: This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbs…
 - [MU Bell Rush: Trade the Earnings and Share Up to 20,000 USDT in Rewards](https://www.binance.com/en/support/announcement/detail/ce7964d1416048c39a987a0d9a4e1caf)
   - This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians, Binance is launching the MU Bell Rush, exclusive to…
-- [Spot Trading Tournament Season 18: Trade to Share Up to 2,000,000 KITE Token Vouchers](https://www.binance.com/en/support/announcement/detail/28f61f58121945e883e7a4fa20288b58)
-  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Disclaimer: This is not available for users…
 
 ## Warnings
 
