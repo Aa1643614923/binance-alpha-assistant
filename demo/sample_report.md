@@ -1,60 +1,66 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-12-18T14:41:00.817325+00:00
+- 生成时间：2026-12-18T19:17:47.765534+00:00
 - 四倍分代币数：9
-- 四倍分 24h 总成交额：720574515.71
+- 四倍分 24h 总成交额：714102381.54
 - 成交额口径：alpha_trade_quote_volume_sum
-- 估算参与人数：87875（按 8200 / 人）
+- 估算参与人数：87086（按 8200 / 人）
 
 ## 四倍分代币
 
-- STRN | Alpha Trade 成交额 715780277.50 | 列表口径 16154216.39 | 涨跌 15.29% | 振幅 21.52% | 估算人数 87290
-- O | Alpha Trade 成交额 2538814.84 | 列表口径 10219082.49 | 涨跌 4.29% | 振幅 84.69% | 估算人数 310
-- ZEST | Alpha Trade 成交额 1445128.11 | 列表口径 585065.53 | 涨跌 -0.56% | 振幅 10.28% | 估算人数 176
-- TAKE | Alpha Trade 成交额 470303.29 | 列表口径 1373447.84 | 涨跌 42.42% | 振幅 53.43% | 估算人数 57
-- GWEI | Alpha Trade 成交额 142391.53 | 列表口径 568042.24 | 涨跌 1.42% | 振幅 6.54% | 估算人数 17
-- ON | Alpha Trade 成交额 84548.74 | 列表口径 655098.12 | 涨跌 5.15% | 振幅 7.99% | 估算人数 10
-- AIA | Alpha Trade 成交额 71875.17 | 列表口径 976471.67 | 涨跌 -2.50% | 振幅 9.14% | 估算人数 9
-- ARIA | Alpha Trade 成交额 34868.75 | 列表口径 2593117.90 | 涨跌 -0.55% | 振幅 6.91% | 估算人数 4
-- STBL | Alpha Trade 成交额 6307.79 | 列表口径 495163.72 | 涨跌 -3.09% | 振幅 5.18% | 估算人数 1
+- STRN | Alpha Trade 成交额 708976850.09 | 列表口径 15823666.04 | 涨跌 12.92% | 振幅 19.49% | 估算人数 86461
+- O | Alpha Trade 成交额 2232041.15 | 列表口径 10018850.97 | 涨跌 -15.21% | 振幅 84.69% | 估算人数 272
+- ZEST | Alpha Trade 成交额 1700106.07 | 列表口径 584921.82 | 涨跌 -4.65% | 振幅 9.19% | 估算人数 207
+- TAKE | Alpha Trade 成交额 835019.13 | 列表口径 1808334.07 | 涨跌 -13.28% | 振幅 52.92% | 估算人数 102
+- GWEI | Alpha Trade 成交额 132624.38 | 列表口径 588823.48 | 涨跌 3.98% | 振幅 8.90% | 估算人数 16
+- ON | Alpha Trade 成交额 102102.82 | 列表口径 835087.38 | 涨跌 5.90% | 振幅 13.72% | 估算人数 12
+- AIA | Alpha Trade 成交额 71863.92 | 列表口径 1081225.62 | 涨跌 -4.58% | 振幅 9.14% | 估算人数 9
+- ARIA | Alpha Trade 成交额 41317.66 | 列表口径 2542964.68 | 涨跌 -0.61% | 振幅 6.91% | 估算人数 5
+- STBL | Alpha Trade 成交额 10456.31 | 列表口径 581219.16 | 涨跌 -1.99% | 振幅 4.73% | 估算人数 1
 
 ## 稳定刷分推荐
 
-- STRN | 分数 67.89 | Alpha Trade 成交额 715780277.50 | 波动 0.69% | 4h 振幅 7.05% | 审计 MID
-  - Alpha Trade 24h 成交额 715,780,277，流动性 1,659,337
-  - Alpha 列表口径 24h 成交额 16,154,216
-  - 短周期波动 0.69%
-  - 4h 振幅 7.05%
+- STRN | 分数 78.16 | Alpha Trade 成交额 708976850.09 | 波动 0.65% | 4h 振幅 5.51% | 审计 MID
+  - Alpha Trade 24h 成交额 708,976,850，流动性 1,656,385
+  - Alpha 列表口径 24h 成交额 15,823,666
+  - 短周期波动 0.65%
+  - 4h 振幅 5.51%
   - 审计风险 MID
-- ZEST | 分数 64.03 | Alpha Trade 成交额 1445128.11 | 波动 0.31% | 4h 振幅 2.65% | 审计 LOW
-  - Alpha Trade 24h 成交额 1,445,128，流动性 1,034,502
-  - Alpha 列表口径 24h 成交额 585,066
-  - 短周期波动 0.31%
-  - 4h 振幅 2.65%
+- ZEST | 分数 65.10 | Alpha Trade 成交额 1700106.07 | 波动 0.43% | 4h 振幅 3.50% | 审计 LOW
+  - Alpha Trade 24h 成交额 1,700,106，流动性 1,030,847
+  - Alpha 列表口径 24h 成交额 584,922
+  - 短周期波动 0.43%
+  - 4h 振幅 3.50%
   - 审计风险 LOW
-- O | 分数 25.04 | Alpha Trade 成交额 2538814.84 | 波动 1.49% | 4h 振幅 9.23% | 审计 LOW
-  - Alpha Trade 24h 成交额 2,538,815，流动性 452,674
-  - Alpha 列表口径 24h 成交额 10,219,082
-  - 短周期波动 1.49%
-  - 4h 振幅 9.23%
+- O | 分数 49.88 | Alpha Trade 成交额 2232041.15 | 波动 1.02% | 4h 振幅 7.69% | 审计 LOW
+  - Alpha Trade 24h 成交额 2,232,041，流动性 452,128
+  - Alpha 列表口径 24h 成交额 10,018,851
+  - 短周期波动 1.02%
+  - 4h 振幅 7.69%
+  - 审计风险 LOW
+- TAKE | 分数 10.02 | Alpha Trade 成交额 835019.13 | 波动 2.42% | 4h 振幅 35.17% | 审计 LOW
+  - Alpha Trade 24h 成交额 835,019，流动性 313,610
+  - Alpha 列表口径 24h 成交额 1,808,334
+  - 短周期波动 2.42%
+  - 4h 振幅 35.17%
   - 审计风险 LOW
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：229
-- O / OUSDT | 24h 涨跌 0.98% | 资金费率 -111.45 bps | 5m 持仓变化 -0.10% | 建议通知
-- EDEN / EDENUSDT | 24h 涨跌 45.33% | 资金费率 -3.28 bps | 5m 持仓变化 0.84% | 建议通知
-- TAKE / TAKEUSDT | 24h 涨跌 43.28% | 资金费率 2.88 bps | 5m 持仓变化 0.12% | 建议通知
-- BOT / BOTUSDT | 24h 涨跌 15.63% | 资金费率 -21.05 bps | 5m 持仓变化 -1.62% | 建议通知
-- CLO / CLOUSDT | 24h 涨跌 -21.97% | 资金费率 6.17 bps | 5m 持仓变化 -0.20% | 建议通知
-- SIREN / SIRENUSDT | 24h 涨跌 -15.12% | 资金费率 9.07 bps | 5m 持仓变化 0.13% | 建议通知
-- ICNT / ICNTUSDT | 24h 涨跌 22.60% | 资金费率 0.50 bps | 5m 持仓变化 -0.28% | 建议通知
-- PHAROS / PHAROSUSDT | 24h 涨跌 -23.08% | 资金费率 2.20 bps | 5m 持仓变化 0.08% | 建议通知
+- O / OUSDT | 24h 涨跌 -17.75% | 资金费率 -115.41 bps | 5m 持仓变化 0.03% | 建议通知
+- EDEN / EDENUSDT | 24h 涨跌 37.01% | 资金费率 -0.23 bps | 5m 持仓变化 1.49% | 建议通知
+- MMT / MMTUSDT | 24h 涨跌 34.22% | 资金费率 0.49 bps | 5m 持仓变化 -0.43% | 建议通知
+- BLESS / BLESSUSDT | 24h 涨跌 26.74% | 资金费率 0.50 bps | 5m 持仓变化 -0.07% | 建议通知
+- STAR / STARUSDT | 24h 涨跌 21.67% | 资金费率 6.56 bps | 5m 持仓变化 0.03% | 建议通知
+- ARX / ARXUSDT | 24h 涨跌 14.98% | 资金费率 5.06 bps | 5m 持仓变化 -0.87% | 建议通知
+- XNY / XNYUSDT | 24h 涨跌 -1.63% | 资金费率 22.69 bps | 5m 持仓变化 0.00% | 继续观察
+- CLO / CLOUSDT | 24h 涨跌 -16.01% | 资金费率 3.85 bps | 5m 持仓变化 0.21% | 建议通知
 
 ## Alpha 日报
 
 - 官方最新上新关注：Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)
-- Latest Binance News：Binance Wallet to Discontinue Support for Cyber
+- Latest Binance News：Important: Transactions with Certain Crypto-Asset Service Providers/Platforms (2026-12-18)
 - Latest Activities：Binance Affiliate Exclusive: Win a Golf Experience at the Dubai Desert Classic 2027
 
 ### 最近 Alpha 上线
@@ -71,12 +77,12 @@
 
 ### Latest Binance News
 
+- [Important: Transactions with Certain Crypto-Asset Service Providers/Platforms (2026-12-18)](https://www.binance.com/en/support/announcement/detail/bc7d0069ec434881806e3bdd7582063c)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians, Following the EU’s 22nd sanctions package, Binance w…
 - [Binance Wallet to Discontinue Support for Cyber](https://www.binance.com/en/support/announcement/detail/367c518ec27c47f4979b7b8e7edfdc1d)
   - This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians,&nbsp; Binance Wallet will discontinue support for th…
 - [Binance Will Support the Cash Dividend Distribution of Invesco QQQ Trust (QQQ), VanEck Semiconductor ETF (SMH), Broadcom Inc. (AVGO), Vistra Corp. (VST), Seagate Technology Holdings plc (STX), ProShares UltraPro Short QQQ (SQQQ), and ProShares UltraPro QQQ (TQQQ) via bStocks](https://www.binance.com/en/support/announcement/detail/496e3e0bfa5f4ea6b88ab4c739ca801b)
   - This is a general announcement. Products and services referred to here may not be available in your region. bStocks are offered through an Approved Prospectus in the ADGM and are…
-- [Binance Convert and Buy/Sell Now Support Fiat to Fiat Transaction](https://www.binance.com/en/support/announcement/detail/5d3a1796b71749c28c7ab18857a3277a)
-  - This is a general announcement. Products and services referred to here may not be available in your region.&nbsp; Fellow Binancians, Binance is excited to announce that Binance no…
 
 ### Latest Activities
 
