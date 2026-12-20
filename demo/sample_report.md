@@ -1,46 +1,45 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-12-19T23:39:58.228012+00:00
-- 四倍分代币数：6
-- 四倍分 24h 总成交额：706355465.38
+- 生成时间：2026-12-20T02:24:09.238347+00:00
+- 四倍分代币数：5
+- 四倍分 24h 总成交额：716745519.76
 - 成交额口径：alpha_trade_quote_volume_sum
-- 估算参与人数：86141（按 8200 / 人）
+- 估算参与人数：87408（按 8200 / 人）
 
 ## 四倍分代币
 
-- STRN | Alpha Trade 成交额 705210579.24 | 列表口径 9636111.18 | 涨跌 0.56% | 振幅 98.40% | 估算人数 86001
-- O | Alpha Trade 成交额 824071.11 | 列表口径 16973704.58 | 涨跌 -28.00% | 振幅 47.45% | 估算人数 100
-- ON | Alpha Trade 成交额 134483.34 | 列表口径 433825.77 | 涨跌 -3.04% | 振幅 5.96% | 估算人数 16
-- GWEI | Alpha Trade 成交额 87251.83 | 列表口径 323065.66 | 涨跌 1.14% | 振幅 3.32% | 估算人数 11
-- ARIA | Alpha Trade 成交额 86957.44 | 列表口径 1937096.67 | 涨跌 -1.65% | 振幅 10.46% | 估算人数 11
-- STBL | Alpha Trade 成交额 12122.42 | 列表口径 563439.81 | 涨跌 -5.07% | 振幅 6.86% | 估算人数 1
+- STRN | Alpha Trade 成交额 715595246.79 | 列表口径 9517154.47 | 涨跌 -2.57% | 振幅 98.40% | 估算人数 87268
+- O | Alpha Trade 成交额 834290.58 | 列表口径 14733964.11 | 涨跌 -22.92% | 振幅 39.24% | 估算人数 102
+- ON | Alpha Trade 成交额 155326.37 | 列表口径 436498.84 | 涨跌 -5.53% | 振幅 8.83% | 估算人数 19
+- GWEI | Alpha Trade 成交额 94766.81 | 列表口径 331514.14 | 涨跌 0.70% | 振幅 3.10% | 估算人数 12
+- ARIA | Alpha Trade 成交额 65889.21 | 列表口径 1868234.65 | 涨跌 -3.22% | 振幅 10.46% | 估算人数 8
 
 ## 稳定刷分推荐
 
-- STRN | 分数 81.00 | Alpha Trade 成交额 705210579.24 | 波动 0.46% | 4h 振幅 4.99% | 审计 MID
-  - Alpha Trade 24h 成交额 705,210,579，流动性 1,675,470
-  - Alpha 列表口径 24h 成交额 9,636,111
-  - 短周期波动 0.46%
-  - 4h 振幅 4.99%
+- STRN | 分数 81.00 | Alpha Trade 成交额 715595246.79 | 波动 0.40% | 4h 振幅 3.25% | 审计 MID
+  - Alpha Trade 24h 成交额 715,595,247，流动性 1,672,303
+  - Alpha 列表口径 24h 成交额 9,517,154
+  - 短周期波动 0.40%
+  - 4h 振幅 3.25%
   - 审计风险 MID
-- O | 分数 25.00 | Alpha Trade 成交额 824071.11 | 波动 0.47% | 4h 振幅 5.55% | 审计 LOW
-  - Alpha Trade 24h 成交额 824,071，流动性 437,242
-  - Alpha 列表口径 24h 成交额 16,973,705
-  - 短周期波动 0.47%
-  - 4h 振幅 5.55%
+- O | 分数 25.00 | Alpha Trade 成交额 834290.58 | 波动 0.78% | 4h 振幅 12.10% | 审计 LOW
+  - Alpha Trade 24h 成交额 834,291，流动性 431,820
+  - Alpha 列表口径 24h 成交额 14,733,964
+  - 短周期波动 0.78%
+  - 4h 振幅 12.10%
   - 审计风险 LOW
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：229
-- BTW / BTWUSDT | 24h 涨跌 -15.23% | 资金费率 -103.43 bps | 5m 持仓变化 -0.22% | 建议通知
-- O / OUSDT | 24h 涨跌 -29.34% | 资金费率 -34.08 bps | 5m 持仓变化 0.67% | 建议通知
-- SKYAI / SKYAIUSDT | 24h 涨跌 40.46% | 资金费率 2.44 bps | 5m 持仓变化 -0.04% | 建议通知
-- BARD / BARDUSDT | 24h 涨跌 13.43% | 资金费率 -23.64 bps | 5m 持仓变化 -0.21% | 建议通知
-- TRUST / TRUSTUSDT | 24h 涨跌 21.55% | 资金费率 5.40 bps | 5m 持仓变化 0.11% | 建议通知
-- USELESS / USELESSUSDT | 24h 涨跌 24.00% | 资金费率 0.24 bps | 5m 持仓变化 0.07% | 建议通知
-- BIRB / BIRBUSDT | 24h 涨跌 17.32% | 资金费率 0.50 bps | 5m 持仓变化 0.01% | 建议通知
-- MMT / MMTUSDT | 24h 涨跌 6.98% | 资金费率 -4.46 bps | 5m 持仓变化 -1.07% | 建议通知
+- O / OUSDT | 24h 涨跌 -21.18% | 资金费率 -35.71 bps | 5m 持仓变化 0.37% | 建议通知
+- MMT / MMTUSDT | 24h 涨跌 10.93% | 资金费率 -27.04 bps | 5m 持仓变化 0.75% | 建议通知
+- BARD / BARDUSDT | 24h 涨跌 17.06% | 资金费率 -23.65 bps | 5m 持仓变化 -0.27% | 建议通知
+- SKYAI / SKYAIUSDT | 24h 涨跌 37.38% | 资金费率 1.82 bps | 5m 持仓变化 0.07% | 建议通知
+- BTW / BTWUSDT | 24h 涨跌 -10.19% | 资金费率 -25.37 bps | 5m 持仓变化 -0.22% | 建议通知
+- TRUST / TRUSTUSDT | 24h 涨跌 15.99% | 资金费率 6.97 bps | 5m 持仓变化 -0.04% | 建议通知
+- BIRB / BIRBUSDT | 24h 涨跌 17.34% | 资金费率 0.50 bps | 5m 持仓变化 0.40% | 建议通知
+- ORDER / ORDERUSDT | 24h 涨跌 -4.77% | 资金费率 -13.59 bps | 5m 持仓变化 -0.01% | 继续观察
 
 ## Alpha 日报
 
@@ -82,5 +81,4 @@
 
 - alpha_ticker:ALPHA_588U: request failed code=-1121 url=https://www.binance.com/bapi/defi/v1/public/alpha-trade/ticker
 - alpha_ticker:ALPHA_444U: request failed code=-1121 url=https://www.binance.com/bapi/defi/v1/public/alpha-trade/ticker
-- alpha_ticker:ALPHA_376U: request failed code=-1121 url=https://www.binance.com/bapi/defi/v1/public/alpha-trade/ticker
 - alpha_ticker:ALPHA_332U: request failed code=-1121 url=https://www.binance.com/bapi/defi/v1/public/alpha-trade/ticker
