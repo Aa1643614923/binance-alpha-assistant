@@ -1,51 +1,45 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-12-21T01:19:34.192212+00:00
+- 生成时间：2026-12-21T07:27:26.252407+00:00
 - 四倍分代币数：5
-- 四倍分 24h 总成交额：713160807.35
+- 四倍分 24h 总成交额：731912037.55
 - 成交额口径：alpha_trade_quote_volume_sum
-- 估算参与人数：86971（按 8200 / 人）
+- 估算参与人数：89258（按 8200 / 人）
 
 ## 四倍分代币
 
-- STRN | Alpha Trade 成交额 712385454.84 | 列表口径 8873663.12 | 涨跌 -8.57% | 振幅 13.84% | 估算人数 86876
-- O | Alpha Trade 成交额 543154.95 | 列表口径 9195320.39 | 涨跌 -20.54% | 振幅 46.49% | 估算人数 66
-- GWEI | Alpha Trade 成交额 124334.26 | 列表口径 572875.85 | 涨跌 -0.10% | 振幅 5.39% | 估算人数 15
-- ON | Alpha Trade 成交额 54871.14 | 列表口径 576421.29 | 涨跌 -4.11% | 振幅 7.02% | 估算人数 7
-- ARIA | Alpha Trade 成交额 52992.16 | 列表口径 274766.64 | 涨跌 -4.13% | 振幅 7.53% | 估算人数 6
+- STRN | Alpha Trade 成交额 731212591.70 | 列表口径 8552699.36 | 涨跌 -9.38% | 振幅 14.97% | 估算人数 89172
+- O | Alpha Trade 成交额 464840.26 | 列表口径 8952068.43 | 涨跌 -23.54% | 振幅 37.20% | 估算人数 57
+- GWEI | Alpha Trade 成交额 129871.32 | 列表口径 595574.52 | 涨跌 0.49% | 振幅 4.82% | 估算人数 16
+- ARIA | Alpha Trade 成交额 60798.00 | 列表口径 264277.35 | 涨跌 -0.64% | 振幅 4.43% | 估算人数 7
+- ON | Alpha Trade 成交额 43936.27 | 列表口径 677103.42 | 涨跌 -1.54% | 振幅 7.08% | 估算人数 5
 
 ## 稳定刷分推荐
 
-- STRN | 分数 81.00 | Alpha Trade 成交额 712385454.84 | 波动 0.36% | 4h 振幅 3.92% | 审计 MID
-  - Alpha Trade 24h 成交额 712,385,455，流动性 1,646,284
-  - Alpha 列表口径 24h 成交额 8,873,663
-  - 短周期波动 0.36%
-  - 4h 振幅 3.92%
+- STRN | 分数 51.00 | Alpha Trade 成交额 731212591.70 | 波动 0.38% | 4h 振幅 4.19% | 审计 MID
+  - Alpha Trade 24h 成交额 731,212,592，流动性 1,639,294
+  - Alpha 列表口径 24h 成交额 8,552,699
+  - 短周期波动 0.38%
+  - 4h 振幅 4.19%
   - 审计风险 MID
-- O | 分数 25.00 | Alpha Trade 成交额 543154.95 | 波动 1.02% | 4h 振幅 12.05% | 审计 LOW
-  - Alpha Trade 24h 成交额 543,155，流动性 395,155
-  - Alpha 列表口径 24h 成交额 9,195,320
-  - 短周期波动 1.02%
-  - 4h 振幅 12.05%
-  - 审计风险 LOW
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：229
-- O / OUSDT | 24h 涨跌 -20.14% | 资金费率 -37.77 bps | 5m 持仓变化 0.11% | 建议通知
-- SKYAI / SKYAIUSDT | 24h 涨跌 55.20% | 资金费率 0.83 bps | 5m 持仓变化 0.07% | 建议通知
-- BTW / BTWUSDT | 24h 涨跌 -33.79% | 资金费率 -8.11 bps | 5m 持仓变化 0.09% | 建议通知
-- MMT / MMTUSDT | 24h 涨跌 -21.05% | 资金费率 -12.39 bps | 5m 持仓变化 -0.06% | 建议通知
-- AKE / AKEUSDT | 24h 涨跌 -28.68% | 资金费率 0.50 bps | 5m 持仓变化 0.14% | 建议通知
-- ONDO / ONDOUSDT | 24h 涨跌 -18.05% | 资金费率 -8.35 bps | 5m 持仓变化 -0.14% | 建议通知
-- CYS / CYSUSDT | 24h 涨跌 19.21% | 资金费率 -4.72 bps | 5m 持仓变化 -1.04% | 建议通知
-- CLO / CLOUSDT | 24h 涨跌 17.71% | 资金费率 4.33 bps | 5m 持仓变化 0.15% | 建议通知
+- BIGTIME / BIGTIMEUSDT | 24h 涨跌 9.34% | 资金费率 -51.21 bps | 5m 持仓变化 0.99% | 建议通知
+- BTW / BTWUSDT | 24h 涨跌 -38.27% | 资金费率 -17.55 bps | 5m 持仓变化 0.73% | 建议通知
+- TAC / TACUSDT | 24h 涨跌 -34.69% | 资金费率 16.94 bps | 5m 持仓变化 0.51% | 建议通知
+- TAC / TACUSDT | 24h 涨跌 -34.69% | 资金费率 16.94 bps | 5m 持仓变化 0.51% | 建议通知
+- O / OUSDT | 24h 涨跌 -22.13% | 资金费率 -25.74 bps | 5m 持仓变化 -0.10% | 建议通知
+- SKYAI / SKYAIUSDT | 24h 涨跌 34.57% | 资金费率 0.50 bps | 5m 持仓变化 -0.02% | 建议通知
+- EDEN / EDENUSDT | 24h 涨跌 3.88% | 资金费率 -23.58 bps | 5m 持仓变化 -0.25% | 建议通知
+- AKE / AKEUSDT | 24h 涨跌 -28.16% | 资金费率 0.50 bps | 5m 持仓变化 0.09% | 建议通知
 
 ## Alpha 日报
 
 - 官方最新上新关注：Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)
 - Latest Binance News：Important: Transactions with Certain Crypto-Asset Service Providers/Platforms (2026-12-18)
-- Latest Activities：Binance Affiliate Exclusive: Win a Golf Experience at the Dubai Desert Classic 2027
+- Latest Activities：Word of the Day: Test Your Knowledge on “Multi-Asset Diversification” to Unlock BNB Rewards!
 
 ### 最近 Alpha 上线
 
@@ -70,12 +64,12 @@
 
 ### Latest Activities
 
+- [Word of the Day: Test Your Knowledge on “Multi-Asset Diversification” to Unlock BNB Rewards!](https://www.binance.com/en/support/announcement/detail/60289d5c650a4a4096e81b987004b86e)
+  - &nbsp; This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Disclaimer: This is not availa…
 - [Binance Affiliate Exclusive: Win a Golf Experience at the Dubai Desert Classic 2027](https://www.binance.com/en/support/announcement/detail/9d49d33f4fdb4a319cd34b6e3ba5bebd)
   - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance is excited…
 - [Monad (MON) Locked Products: Share 349.8 Million MON in APR Rewards](https://www.binance.com/en/support/announcement/detail/2ef96a97faf1409d8573226751d42998)
   - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance Simple Ear…
-- [Hold RLUSD in Any Binance Accounts to Earn Up to 1.3x the Base APR](https://www.binance.com/en/support/announcement/detail/57cb3a4f4c2f43d6bf0641ec6c7f82e8)
-  - Disclaimer: This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbs…
 
 ## Warnings
 
