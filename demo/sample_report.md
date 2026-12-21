@@ -1,57 +1,63 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-12-21T07:27:26.252407+00:00
+- 生成时间：2026-12-21T17:07:05.792680+00:00
 - 四倍分代币数：5
-- 四倍分 24h 总成交额：731912037.55
+- 四倍分 24h 总成交额：723245718.99
 - 成交额口径：alpha_trade_quote_volume_sum
-- 估算参与人数：89258（按 8200 / 人）
+- 估算参与人数：88201（按 8200 / 人）
 
 ## 四倍分代币
 
-- STRN | Alpha Trade 成交额 731212591.70 | 列表口径 8552699.36 | 涨跌 -9.38% | 振幅 14.97% | 估算人数 89172
-- O | Alpha Trade 成交额 464840.26 | 列表口径 8952068.43 | 涨跌 -23.54% | 振幅 37.20% | 估算人数 57
-- GWEI | Alpha Trade 成交额 129871.32 | 列表口径 595574.52 | 涨跌 0.49% | 振幅 4.82% | 估算人数 16
-- ARIA | Alpha Trade 成交额 60798.00 | 列表口径 264277.35 | 涨跌 -0.64% | 振幅 4.43% | 估算人数 7
-- ON | Alpha Trade 成交额 43936.27 | 列表口径 677103.42 | 涨跌 -1.54% | 振幅 7.08% | 估算人数 5
+- STRN | Alpha Trade 成交额 721778978.07 | 列表口径 8674533.68 | 涨跌 -10.82% | 振幅 15.47% | 估算人数 88022
+- GWEI | Alpha Trade 成交额 794771.50 | 列表口径 3499038.36 | 涨跌 14.65% | 振幅 38.61% | 估算人数 97
+- O | Alpha Trade 成交额 416742.86 | 列表口径 9236374.24 | 涨跌 -12.30% | 振幅 40.81% | 估算人数 51
+- ARIA | Alpha Trade 成交额 207954.49 | 列表口径 2616010.77 | 涨跌 -1.31% | 振幅 16.82% | 估算人数 25
+- ON | Alpha Trade 成交额 47272.07 | 列表口径 639262.62 | 涨跌 -2.45% | 振幅 8.17% | 估算人数 6
 
 ## 稳定刷分推荐
 
-- STRN | 分数 51.00 | Alpha Trade 成交额 731212591.70 | 波动 0.38% | 4h 振幅 4.19% | 审计 MID
-  - Alpha Trade 24h 成交额 731,212,592，流动性 1,639,294
-  - Alpha 列表口径 24h 成交额 8,552,699
-  - 短周期波动 0.38%
-  - 4h 振幅 4.19%
+- STRN | 分数 96.00 | Alpha Trade 成交额 721778978.07 | 波动 0.58% | 4h 振幅 6.11% | 审计 MID
+  - Alpha Trade 24h 成交额 721,778,978，流动性 1,625,029
+  - Alpha 列表口径 24h 成交额 8,674,534
+  - 短周期波动 0.58%
+  - 4h 振幅 6.11%
   - 审计风险 MID
+- GWEI | 分数 10.00 | Alpha Trade 成交额 794771.50 | 波动 1.99% | 4h 振幅 28.34% | 审计 LOW
+  - Alpha Trade 24h 成交额 794,772，流动性 632,287
+  - Alpha 列表口径 24h 成交额 3,499,038
+  - 短周期波动 1.99%
+  - 4h 振幅 28.34%
+  - 审计风险 LOW
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：229
-- BIGTIME / BIGTIMEUSDT | 24h 涨跌 9.34% | 资金费率 -51.21 bps | 5m 持仓变化 0.99% | 建议通知
-- BTW / BTWUSDT | 24h 涨跌 -38.27% | 资金费率 -17.55 bps | 5m 持仓变化 0.73% | 建议通知
-- TAC / TACUSDT | 24h 涨跌 -34.69% | 资金费率 16.94 bps | 5m 持仓变化 0.51% | 建议通知
-- TAC / TACUSDT | 24h 涨跌 -34.69% | 资金费率 16.94 bps | 5m 持仓变化 0.51% | 建议通知
-- O / OUSDT | 24h 涨跌 -22.13% | 资金费率 -25.74 bps | 5m 持仓变化 -0.10% | 建议通知
-- SKYAI / SKYAIUSDT | 24h 涨跌 34.57% | 资金费率 0.50 bps | 5m 持仓变化 -0.02% | 建议通知
-- EDEN / EDENUSDT | 24h 涨跌 3.88% | 资金费率 -23.58 bps | 5m 持仓变化 -0.25% | 建议通知
-- AKE / AKEUSDT | 24h 涨跌 -28.16% | 资金费率 0.50 bps | 5m 持仓变化 0.09% | 建议通知
+- HOME / HOMEUSDT | 24h 涨跌 143.91% | 资金费率 1.43 bps | 5m 持仓变化 -0.94% | 建议通知
+- TAC / TACUSDT | 24h 涨跌 -37.63% | 资金费率 23.47 bps | 5m 持仓变化 0.42% | 建议通知
+- TAC / TACUSDT | 24h 涨跌 -37.63% | 资金费率 23.47 bps | 5m 持仓变化 0.42% | 建议通知
+- HUMA / HUMAUSDT | 24h 涨跌 6.22% | 资金费率 -37.74 bps | 5m 持仓变化 -1.44% | 建议通知
+- RESOLV / RESOLVUSDT | 24h 涨跌 -29.64% | 资金费率 -6.83 bps | 5m 持仓变化 -0.17% | 建议通知
+- KAT / KATUSDT | 24h 涨跌 17.33% | 资金费率 -17.01 bps | 5m 持仓变化 0.59% | 建议通知
+- CFG / CFGUSDT | 24h 涨跌 3.65% | 资金费率 -30.15 bps | 5m 持仓变化 -0.78% | 建议通知
+- ONDO / ONDOUSDT | 24h 涨跌 -23.49% | 资金费率 -2.50 bps | 5m 持仓变化 0.17% | 建议通知
 
 ## Alpha 日报
 
-- 官方最新上新关注：Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)
+- 官方最新上新关注：Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)
 - Latest Binance News：Important: Transactions with Certain Crypto-Asset Service Providers/Platforms (2026-12-18)
-- Latest Activities：Word of the Day: Test Your Knowledge on “Multi-Asset Diversification” to Unlock BNB Rewards!
+- Latest Activities：USDT-to-USDC 1:1 (up to 15bps) Conversion, with 4% APR Locked Earn Rewards
 
 ### 最近 Alpha 上线
 
 
 ### New Cryptocurrency Listing
 
+- [Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-23)](https://www.binance.com/en/support/announcement/detail/0e19c1abd2b744f08b6be784a6484dc8)
+  - This is a general Binance Exchange Notice and a Notice for the purposes of the Clearing Rules . Products and services referred to here may not be available in your region. Fellow…
 - [Binance Futures Will Launch Multiple USDⓈ-Margined TradFi Perpetual Contracts (2026-12-21)](https://www.binance.com/en/support/announcement/detail/90f7cb4e9bbb44b68611c6cd3e257b26)
   - This is a general Binance Exchange Notice and a Notice for the purposes of the Clearing Rules . Products and services referred to here may not be available in your region. Fellow…
 - [Binance Futures Will Launch Multiple TradFi USDⓈ-Margined Perpetual Contracts (2026-12-17)](https://www.binance.com/en/support/announcement/detail/345f8f7f1f024beba91ca112fc3ace7d)
   - This is a general Binance Exchange Notice and a Notice for the purposes of the Clearing Rules . Products and services referred to here may not be available in your region. Fellow…
-- [Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-16](https://www.binance.com/en/support/announcement/detail/026dbe76b4b54807b7b0d24f280fefa9)
-  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region.&nbsp; Disclaimer: bStocks are offered throu…
 
 ### Latest Binance News
 
@@ -64,12 +70,12 @@
 
 ### Latest Activities
 
-- [Word of the Day: Test Your Knowledge on “Multi-Asset Diversification” to Unlock BNB Rewards!](https://www.binance.com/en/support/announcement/detail/60289d5c650a4a4096e81b987004b86e)
-  - &nbsp; This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Disclaimer: This is not availa…
-- [Binance Affiliate Exclusive: Win a Golf Experience at the Dubai Desert Classic 2027](https://www.binance.com/en/support/announcement/detail/9d49d33f4fdb4a319cd34b6e3ba5bebd)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance is excited…
-- [Monad (MON) Locked Products: Share 349.8 Million MON in APR Rewards](https://www.binance.com/en/support/announcement/detail/2ef96a97faf1409d8573226751d42998)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance Simple Ear…
+- [USDT-to-USDC 1:1 (up to 15bps) Conversion, with 4% APR Locked Earn Rewards](https://www.binance.com/en/support/announcement/detail/b4cf18c4900e4b1ea5f7c5d24e0ee0a3)
+  - Disclaimer: This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbs…
+- [Binance Starter Pack: New Year Edition](https://www.binance.com/en/support/announcement/detail/4532679bfc30412285a2812d0d151895)
+  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancia…
+- [Sub-Affiliate Campaign: More Invites, More Mystery Boxes — Stack Up to 1,000 USDC worth of Trading Rewards!](https://www.binance.com/en/support/announcement/detail/1e96f4bf4800475ba895f6d497be9f2e)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance is launchi…
 
 ## Warnings
 
