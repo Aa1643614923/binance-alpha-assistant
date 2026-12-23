@@ -1,52 +1,52 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-12-22T23:20:20.123726+00:00
+- 生成时间：2026-12-23T03:27:22.987854+00:00
 - 四倍分代币数：6
-- 四倍分 24h 总成交额：687937606.58
+- 四倍分 24h 总成交额：693246622.48
 - 成交额口径：alpha_trade_quote_volume_sum
-- 估算参与人数：83895（按 8200 / 人）
+- 估算参与人数：84542（按 8200 / 人）
 
 ## 四倍分代币
 
-- STRN | Alpha Trade 成交额 686318562.43 | 列表口径 6638945.52 | 涨跌 -6.51% | 振幅 15.54% | 估算人数 83697
-- O | Alpha Trade 成交额 715969.33 | 列表口径 8412405.32 | 涨跌 -39.32% | 振幅 91.32% | 估算人数 87
-- GWEI | Alpha Trade 成交额 452899.94 | 列表口径 2889601.59 | 涨跌 3.58% | 振幅 14.38% | 估算人数 55
-- UB | Alpha Trade 成交额 236921.99 | 列表口径 2868915.70 | 涨跌 -3.02% | 振幅 10.22% | 估算人数 29
-- ARIA | Alpha Trade 成交额 146100.25 | 列表口径 2159809.22 | 涨跌 -1.37% | 振幅 17.97% | 估算人数 18
-- ON | Alpha Trade 成交额 67152.63 | 列表口径 515535.42 | 涨跌 -0.15% | 振幅 7.24% | 估算人数 8
+- STRN | Alpha Trade 成交额 691600376.25 | 列表口径 6055509.77 | 涨跌 -5.59% | 振幅 14.48% | 估算人数 84342
+- O | Alpha Trade 成交额 807109.86 | 列表口径 8882256.57 | 涨跌 -35.33% | 振幅 78.55% | 估算人数 98
+- GWEI | Alpha Trade 成交额 394255.95 | 列表口径 2561394.67 | 涨跌 4.99% | 振幅 12.00% | 估算人数 48
+- UB | Alpha Trade 成交额 246839.82 | 列表口径 2947412.78 | 涨跌 -3.19% | 振幅 9.55% | 估算人数 30
+- ARIA | Alpha Trade 成交额 136041.94 | 列表口径 1602884.17 | 涨跌 0.07% | 振幅 12.91% | 估算人数 17
+- ON | Alpha Trade 成交额 61998.67 | 列表口径 501432.24 | 涨跌 -4.82% | 振幅 7.24% | 估算人数 8
 
 ## 稳定刷分推荐
 
-- STRN | 分数 81.00 | Alpha Trade 成交额 686318562.43 | 波动 0.58% | 4h 振幅 6.80% | 审计 MID
-  - Alpha Trade 24h 成交额 686,318,562，流动性 1,585,033
-  - Alpha 列表口径 24h 成交额 6,638,946
-  - 短周期波动 0.58%
-  - 4h 振幅 6.80%
+- STRN | 分数 81.00 | Alpha Trade 成交额 691600376.25 | 波动 0.48% | 4h 振幅 3.73% | 审计 MID
+  - Alpha Trade 24h 成交额 691,600,376，流动性 1,586,172
+  - Alpha 列表口径 24h 成交额 6,055,510
+  - 短周期波动 0.48%
+  - 4h 振幅 3.73%
   - 审计风险 MID
-- O | 分数 25.00 | Alpha Trade 成交额 715969.33 | 波动 1.47% | 4h 振幅 20.59% | 审计 LOW
-  - Alpha Trade 24h 成交额 715,969，流动性 1,114,398
-  - Alpha 列表口径 24h 成交额 8,412,405
-  - 短周期波动 1.47%
-  - 4h 振幅 20.59%
+- O | 分数 25.00 | Alpha Trade 成交额 807109.86 | 波动 1.84% | 4h 振幅 15.48% | 审计 LOW
+  - Alpha Trade 24h 成交额 807,110，流动性 1,110,127
+  - Alpha 列表口径 24h 成交额 8,882,257
+  - 短周期波动 1.84%
+  - 4h 振幅 15.48%
   - 审计风险 LOW
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：229
-- SKYAI / SKYAIUSDT | 24h 涨跌 138.47% | 资金费率 3.45 bps | 5m 持仓变化 0.01% | 建议通知
-- 龙虾 / 龙虾USDT | 24h 涨跌 51.27% | 资金费率 7.41 bps | 5m 持仓变化 0.08% | 建议通知
-- O / OUSDT | 24h 涨跌 -39.00% | 资金费率 -3.74 bps | 5m 持仓变化 0.34% | 建议通知
-- BTW / BTWUSDT | 24h 涨跌 -27.47% | 资金费率 -10.64 bps | 5m 持仓变化 0.17% | 建议通知
-- RECALL / RECALLUSDT | 24h 涨跌 8.56% | 资金费率 24.89 bps | 5m 持仓变化 0.10% | 继续观察
-- BMT / BMTUSDT | 24h 涨跌 15.49% | 资金费率 -13.27 bps | 5m 持仓变化 -0.11% | 建议通知
-- MEME / MEMEUSDT | 24h 涨跌 12.86% | 资金费率 -16.00 bps | 5m 持仓变化 -0.20% | 建议通知
-- RESOLV / RESOLVUSDT | 24h 涨跌 -12.99% | 资金费率 -16.37 bps | 5m 持仓变化 -0.04% | 建议通知
+- SKYAI / SKYAIUSDT | 24h 涨跌 95.96% | 资金费率 0.50 bps | 5m 持仓变化 0.28% | 建议通知
+- BTW / BTWUSDT | 24h 涨跌 -30.02% | 资金费率 -34.92 bps | 5m 持仓变化 1.53% | 建议通知
+- O / OUSDT | 24h 涨跌 -35.22% | 资金费率 -9.97 bps | 5m 持仓变化 -0.14% | 建议通知
+- TOWNS / TOWNSUSDT | 24h 涨跌 37.79% | 资金费率 0.50 bps | 5m 持仓变化 0.08% | 建议通知
+- RESOLV / RESOLVUSDT | 24h 涨跌 -14.62% | 资金费率 -17.15 bps | 5m 持仓变化 0.49% | 建议通知
+- TAC / TACUSDT | 24h 涨跌 -18.42% | 资金费率 13.99 bps | 5m 持仓变化 0.16% | 继续观察
+- TAC / TACUSDT | 24h 涨跌 -18.42% | 资金费率 13.99 bps | 5m 持仓变化 0.16% | 继续观察
+- DATAIP / DATAIPUSDT | 24h 涨跌 2.26% | 资金费率 -26.94 bps | 5m 持仓变化 -0.03% | 继续观察
 
 ## Alpha 日报
 
 - 官方最新上新关注：Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23
 - Latest Binance News：Binance Futures Will Apply Last Price Protected Mechanism on USDⓈ-Margined INITUSDT Perpetual Contract (2026-12-22)
-- Latest Activities：Share Your Year in Review Story and Win From a 1,000 USDC Prize Pool!
+- Latest Activities：Binance Lite Loan Christmas Special: Borrow Simply and Pay 50% Less in Fees (2026-12-23)
 
 ### 最近 Alpha 上线
 
@@ -71,12 +71,12 @@
 
 ### Latest Activities
 
+- [Binance Lite Loan Christmas Special: Borrow Simply and Pay 50% Less in Fees (2026-12-23)](https://www.binance.com/en/support/announcement/detail/3f1999d750e342db9e2d6481a7fdceca)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancians, Binance is excited to ex…
 - [Share Your Year in Review Story and Win From a 1,000 USDC Prize Pool!](https://www.binance.com/en/support/announcement/detail/d35396f2e2cf421fa2ed9df443c695c3)
   - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, What a year it's b…
 - [2026 Binance Year in Review](https://www.binance.com/en/support/announcement/detail/a389d8eb421843158a8d39aef957e51d)
   - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancia…
-- [Binance Lifestyle Christmas & New Year Campaign: Collect Gift Boxes and Share 20,000 USDT Worth of Rewards!](https://www.binance.com/en/support/announcement/detail/0592fa193d8741afba2c38d85c754955)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, This holiday seaso…
 
 ## Warnings
 
