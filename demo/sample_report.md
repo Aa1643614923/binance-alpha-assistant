@@ -1,57 +1,57 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-12-24T02:42:44.891888+00:00
+- 生成时间：2026-12-24T09:28:52.770053+00:00
 - 四倍分代币数：6
-- 四倍分 24h 总成交额：680820599.01
+- 四倍分 24h 总成交额：662057652.90
 - 成交额口径：alpha_trade_quote_volume_sum
-- 估算参与人数：83027（按 8200 / 人）
+- 估算参与人数：80739（按 8200 / 人）
 
 ## 四倍分代币
 
-- STRN | Alpha Trade 成交额 677021670.82 | 列表口径 6480237.12 | 涨跌 2.41% | 振幅 15.67% | 估算人数 82564
-- DGAI | Alpha Trade 成交额 2656582.42 | 列表口径 15583458.42 | 涨跌 -2.72% | 振幅 16.16% | 估算人数 324
-- O | Alpha Trade 成交额 769978.44 | 列表口径 7234255.64 | 涨跌 -14.27% | 振幅 42.39% | 估算人数 94
-- GWEI | Alpha Trade 成交额 252255.30 | 列表口径 952969.71 | 涨跌 4.23% | 振幅 13.33% | 估算人数 31
-- ARIA | Alpha Trade 成交额 64061.08 | 列表口径 537639.64 | 涨跌 -0.48% | 振幅 13.75% | 估算人数 8
-- UB | Alpha Trade 成交额 56050.94 | 列表口径 833797.67 | 涨跌 -1.43% | 振幅 4.42% | 估算人数 7
+- STRN | Alpha Trade 成交额 658315395.91 | 列表口径 7043646.59 | 涨跌 1.88% | 振幅 15.67% | 估算人数 80282
+- DGAI | Alpha Trade 成交额 2743403.34 | 列表口径 13642457.52 | 涨跌 -14.12% | 振幅 17.06% | 估算人数 335
+- O | Alpha Trade 成交额 663658.83 | 列表口径 8113865.12 | 涨跌 1.39% | 振幅 37.20% | 估算人数 81
+- GWEI | Alpha Trade 成交额 234421.31 | 列表口径 810744.14 | 涨跌 3.34% | 振幅 9.61% | 估算人数 29
+- ARIA | Alpha Trade 成交额 58021.67 | 列表口径 446653.45 | 涨跌 -1.95% | 振幅 13.75% | 估算人数 7
+- UB | Alpha Trade 成交额 42751.83 | 列表口径 751044.28 | 涨跌 -1.64% | 振幅 2.81% | 估算人数 5
 
 ## 稳定刷分推荐
 
-- DGAI | 分数 60.07 | Alpha Trade 成交额 2656582.42 | 波动 0.14% | 4h 振幅 1.23% | 审计 LOW
-  - Alpha Trade 24h 成交额 2,656,582，流动性 2,726,964
-  - Alpha 列表口径 24h 成交额 15,583,458
-  - 短周期波动 0.14%
-  - 4h 振幅 1.23%
-  - 审计风险 LOW
-- STRN | 分数 60.04 | Alpha Trade 成交额 677021670.82 | 波动 0.67% | 4h 振幅 9.55% | 审计 MID
-  - Alpha Trade 24h 成交额 677,021,671，流动性 1,186,944
-  - Alpha 列表口径 24h 成交额 6,480,237
-  - 短周期波动 0.67%
-  - 4h 振幅 9.55%
+- STRN | 分数 63.77 | Alpha Trade 成交额 658315395.91 | 波动 0.40% | 4h 振幅 3.58% | 审计 MID
+  - Alpha Trade 24h 成交额 658,315,396，流动性 1,178,222
+  - Alpha 列表口径 24h 成交额 7,043,647
+  - 短周期波动 0.40%
+  - 4h 振幅 3.58%
   - 审计风险 MID
-- O | 分数 25.00 | Alpha Trade 成交额 769978.44 | 波动 1.59% | 4h 振幅 13.46% | 审计 LOW
-  - Alpha Trade 24h 成交额 769,978，流动性 155,875
-  - Alpha 列表口径 24h 成交额 7,234,256
-  - 短周期波动 1.59%
-  - 4h 振幅 13.46%
+- DGAI | 分数 60.08 | Alpha Trade 成交额 2743403.34 | 波动 0.17% | 4h 振幅 2.37% | 审计 LOW
+  - Alpha Trade 24h 成交额 2,743,403，流动性 2,709,776
+  - Alpha 列表口径 24h 成交额 13,642,458
+  - 短周期波动 0.17%
+  - 4h 振幅 2.37%
+  - 审计风险 LOW
+- O | 分数 25.00 | Alpha Trade 成交额 663658.83 | 波动 0.72% | 4h 振幅 8.83% | 审计 LOW
+  - Alpha Trade 24h 成交额 663,659，流动性 162,838
+  - Alpha 列表口径 24h 成交额 8,113,865
+  - 短周期波动 0.72%
+  - 4h 振幅 8.83%
   - 审计风险 LOW
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：229
-- TOSHI / TOSHIUSDT | 24h 涨跌 33.86% | 资金费率 -4.64 bps | 5m 持仓变化 15.07% | 建议通知
-- DATAIP / DATAIPUSDT | 24h 涨跌 -0.73% | 资金费率 -46.91 bps | 5m 持仓变化 -0.27% | 继续观察
-- SKYAI / SKYAIUSDT | 24h 涨跌 -35.42% | 资金费率 0.50 bps | 5m 持仓变化 0.11% | 建议通知
-- KOMA / KOMAUSDT | 24h 涨跌 28.15% | 资金费率 0.50 bps | 5m 持仓变化 0.36% | 建议通知
-- MEME / MEMEUSDT | 24h 涨跌 4.29% | 资金费率 -18.98 bps | 5m 持仓变化 0.95% | 建议通知
-- AGT / AGTUSDT | 24h 涨跌 19.00% | 资金费率 5.89 bps | 5m 持仓变化 0.06% | 建议通知
-- GRIFFAIN / GRIFFAINUSDT | 24h 涨跌 -22.57% | 资金费率 -1.08 bps | 5m 持仓变化 0.05% | 建议通知
-- TAC / TACUSDT | 24h 涨跌 -1.25% | 资金费率 21.21 bps | 5m 持仓变化 0.05% | 建议通知
+- BMT / BMTUSDT | 24h 涨跌 26.48% | 资金费率 -134.23 bps | 5m 持仓变化 0.53% | 建议通知
+- TOSHI / TOSHIUSDT | 24h 涨跌 8.86% | 资金费率 -36.16 bps | 5m 持仓变化 -0.09% | 建议通知
+- BTW / BTWUSDT | 24h 涨跌 5.62% | 资金费率 -27.55 bps | 5m 持仓变化 0.02% | 建议通知
+- SKYAI / SKYAIUSDT | 24h 涨跌 -20.79% | 资金费率 -0.06 bps | 5m 持仓变化 -0.50% | 建议通知
+- BIRB / BIRBUSDT | 24h 涨跌 23.21% | 资金费率 0.61 bps | 5m 持仓变化 0.23% | 建议通知
+- TAC / TACUSDT | 24h 涨跌 10.29% | 资金费率 11.89 bps | 5m 持仓变化 0.10% | 建议通知
+- TAC / TACUSDT | 24h 涨跌 10.29% | 资金费率 11.89 bps | 5m 持仓变化 0.10% | 建议通知
+- KOMA / KOMAUSDT | 24h 涨跌 18.66% | 资金费率 0.50 bps | 5m 持仓变化 0.16% | 建议通知
 
 ## Alpha 日报
 
 - 官方最新上新关注：Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23
-- Latest Binance News：Binance Now Supports 105 bStocks Tokenized Securities as VIP Loan Collateral Assets (2026-12-24)
+- Latest Binance News：Binance Exchange Extends Zero Maker Fee Promotion for bStocks Trading Pairs - 2026-12-24
 - Latest Activities：Spot Trading Tournament Season 19: Trade to Share Up to 200,000 USDC Token Vouchers
 
 ### 最近 Alpha 上线
@@ -68,12 +68,12 @@
 
 ### Latest Binance News
 
-- [Binance Now Supports 105 bStocks Tokenized Securities as VIP Loan Collateral Assets (2026-12-24)](https://www.binance.com/en/support/announcement/detail/c4ee8833abe84e1dafa783a758da9f3d)
-  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region.&nbsp; Disclaimer: bStocks are offered throu…
-- [Binance Alpha Trading Competition: Trade Intuition (TRUST) and Share $200K Worth of Rewards (2026-12-23)](https://www.binance.com/en/support/announcement/detail/6495b0b445664034839ad779ad9b4cd6)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians,&nbsp; Binance Wall…
-- [Binance Earn Yield Arena: Share 349.8 Million MON With This Week’s New Limited-Time Offers! (2026-12-23)](https://www.binance.com/en/support/announcement/detail/03a3b32c92b34f0f9b83c8ae9b3acc80)
-  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region.&nbsp; Fellow Binancians,&nbsp; Binance Earn…
+- [Binance Exchange Extends Zero Maker Fee Promotion for bStocks Trading Pairs - 2026-12-24](https://www.binance.com/en/support/announcement/detail/2582135a0d584e3782ac7e17734ed957)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance is excited…
+- [Binance Futures Updates Trading Fee Discount for TradFi Perps (2026-12-30)](https://www.binance.com/en/support/announcement/detail/fef6bd2449a542c8978de7a490b84d7d)
+  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Fellow Binancians, Binance Futures is updat…
+- [Binance Will Extend the Monitoring Tag to Include BB, JOE, MANTRA, RVN, SAGA, STRAX, TNSR & WAXP on 2026-12-24](https://www.binance.com/en/support/announcement/detail/6c961615798340aa8106fecddc910861)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians, Based on recent reviews, Binance will extend the Mon…
 
 ### Latest Activities
 
