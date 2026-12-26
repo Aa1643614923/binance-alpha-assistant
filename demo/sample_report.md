@@ -1,57 +1,57 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-12-26T07:27:35.914910+00:00
+- 生成时间：2026-12-26T14:24:40.720383+00:00
 - 四倍分代币数：6
-- 四倍分 24h 总成交额：659240210.23
+- 四倍分 24h 总成交额：650336067.66
 - 成交额口径：alpha_trade_quote_volume_sum
-- 估算参与人数：80395（按 8200 / 人）
+- 估算参与人数：79309（按 8200 / 人）
 
 ## 四倍分代币
 
-- STRN | Alpha Trade 成交额 655307236.99 | 列表口径 1576454.82 | 涨跌 -0.05% | 振幅 7.33% | 估算人数 79916
-- DGAI | Alpha Trade 成交额 2297929.67 | 列表口径 10534892.02 | 涨跌 4.72% | 振幅 6.19% | 估算人数 280
-- GWEI | Alpha Trade 成交额 1185017.52 | 列表口径 8176001.98 | 涨跌 17.41% | 振幅 26.57% | 估算人数 145
-- O | Alpha Trade 成交额 365348.04 | 列表口径 511605.78 | 涨跌 -8.61% | 振幅 16.38% | 估算人数 45
-- ARIA | Alpha Trade 成交额 60808.05 | 列表口径 124519.17 | 涨跌 -0.22% | 振幅 2.22% | 估算人数 7
-- UB | Alpha Trade 成交额 23869.95 | 列表口径 1320323.73 | 涨跌 -1.29% | 振幅 6.41% | 估算人数 3
+- STRN | Alpha Trade 成交额 646133419.58 | 列表口径 1399936.06 | 涨跌 2.49% | 振幅 7.33% | 估算人数 78797
+- DGAI | Alpha Trade 成交额 2265835.62 | 列表口径 11068682.68 | 涨跌 0.64% | 振幅 6.63% | 估算人数 276
+- GWEI | Alpha Trade 成交额 1419271.28 | 列表口径 7361392.85 | 涨跌 3.36% | 振幅 16.35% | 估算人数 173
+- ARIA | Alpha Trade 成交额 320660.44 | 列表口径 202648.46 | 涨跌 -0.74% | 振幅 4.55% | 估算人数 39
+- O | Alpha Trade 成交额 173455.75 | 列表口径 340661.01 | 涨跌 -6.28% | 振幅 13.26% | 估算人数 21
+- UB | Alpha Trade 成交额 23425.00 | 列表口径 954093.21 | 涨跌 -5.90% | 振幅 7.38% | 估算人数 3
 
 ## 稳定刷分推荐
 
-- DGAI | 分数 68.23 | Alpha Trade 成交额 2297929.67 | 波动 0.18% | 4h 振幅 2.42% | 审计 LOW
-  - Alpha Trade 24h 成交额 2,297,930，流动性 2,678,977
-  - Alpha 列表口径 24h 成交额 10,534,892
-  - 短周期波动 0.18%
-  - 4h 振幅 2.42%
-  - 审计风险 LOW
-- STRN | 分数 62.74 | Alpha Trade 成交额 655307236.99 | 波动 0.51% | 4h 振幅 4.48% | 审计 MID
-  - Alpha Trade 24h 成交额 655,307,237，流动性 1,158,191
-  - Alpha 列表口径 24h 成交额 1,576,455
-  - 短周期波动 0.51%
-  - 4h 振幅 4.48%
+- STRN | 分数 79.97 | Alpha Trade 成交额 646133419.58 | 波动 0.32% | 4h 振幅 3.84% | 审计 MID
+  - Alpha Trade 24h 成交额 646,133,420，流动性 1,170,834
+  - Alpha 列表口径 24h 成交额 1,399,936
+  - 短周期波动 0.32%
+  - 4h 振幅 3.84%
   - 审计风险 MID
-- GWEI | 分数 10.00 | Alpha Trade 成交额 1185017.52 | 波动 0.90% | 4h 振幅 4.86% | 审计 LOW
-  - Alpha Trade 24h 成交额 1,185,018，流动性 744,928
-  - Alpha 列表口径 24h 成交额 8,176,002
-  - 短周期波动 0.90%
-  - 4h 振幅 4.86%
+- DGAI | 分数 66.45 | Alpha Trade 成交额 2265835.62 | 波动 0.39% | 4h 振幅 3.47% | 审计 LOW
+  - Alpha Trade 24h 成交额 2,265,836，流动性 2,696,370
+  - Alpha 列表口径 24h 成交额 11,068,683
+  - 短周期波动 0.39%
+  - 4h 振幅 3.47%
+  - 审计风险 LOW
+- GWEI | 分数 10.00 | Alpha Trade 成交额 1419271.28 | 波动 1.07% | 4h 振幅 12.97% | 审计 LOW
+  - Alpha Trade 24h 成交额 1,419,271，流动性 745,246
+  - Alpha 列表口径 24h 成交额 7,361,393
+  - 短周期波动 1.07%
+  - 4h 振幅 12.97%
   - 审计风险 LOW
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：229
-- WET / WETUSDT | 24h 涨跌 9.59% | 资金费率 -122.93 bps | 5m 持仓变化 -0.37% | 建议通知
-- ZKC / ZKCUSDT | 24h 涨跌 10.67% | 资金费率 -44.95 bps | 5m 持仓变化 7.41% | 建议通知
-- IDOL / IDOLUSDT | 24h 涨跌 28.73% | 资金费率 7.67 bps | 5m 持仓变化 0.29% | 建议通知
-- SKYAI / SKYAIUSDT | 24h 涨跌 31.71% | 资金费率 1.41 bps | 5m 持仓变化 0.92% | 建议通知
-- BTW / BTWUSDT | 24h 涨跌 -7.73% | 资金费率 -19.76 bps | 5m 持仓变化 0.33% | 建议通知
-- AT / ATUSDT | 24h 涨跌 19.05% | 资金费率 -10.00 bps | 5m 持仓变化 0.02% | 建议通知
-- BLUAI / BLUAIUSDT | 24h 涨跌 10.06% | 资金费率 19.62 bps | 5m 持仓变化 0.02% | 继续观察
-- RECALL / RECALLUSDT | 24h 涨跌 16.05% | 资金费率 -9.80 bps | 5m 持仓变化 -0.41% | 建议通知
+- SAHARA / SAHARAUSDT | 24h 涨跌 3.63% | 资金费率 -61.99 bps | 5m 持仓变化 0.01% | 建议通知
+- BTW / BTWUSDT | 24h 涨跌 -13.82% | 资金费率 -21.51 bps | 5m 持仓变化 -0.34% | 建议通知
+- WET / WETUSDT | 24h 涨跌 0.49% | 资金费率 -31.70 bps | 5m 持仓变化 0.05% | 建议通知
+- IDOL / IDOLUSDT | 24h 涨跌 22.32% | 资金费率 5.45 bps | 5m 持仓变化 0.40% | 建议通知
+- 2Z / 2ZUSDT | 24h 涨跌 2.94% | 资金费率 -23.63 bps | 5m 持仓变化 -0.20% | 建议通知
+- COLLECT / COLLECTUSDT | 24h 涨跌 18.74% | 资金费率 3.39 bps | 5m 持仓变化 0.01% | 建议通知
+- SKYAI / SKYAIUSDT | 24h 涨跌 14.26% | 资金费率 1.49 bps | 5m 持仓变化 -0.53% | 建议通知
+- HOME / HOMEUSDT | 24h 涨跌 -15.03% | 资金费率 0.50 bps | 5m 持仓变化 0.19% | 建议通知
 
 ## Alpha 日报
 
 - 官方最新上新关注：Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23
-- Latest Binance News：Important Updates on Dividend Adjustment Process of SAMSUNGUSDT TradFi Perpetual Contract (2026-12-29)
+- Latest Binance News：Notice of Updates on the Dividend Adjustment Process of Multiple TradFi Perpetual Contracts
 - Latest Activities：Binance Alpha Trading Competition: Trade Capricorn (APR) and Share $200K Worth of Rewards (2026-12-24)
 
 ### 最近 Alpha 上线
@@ -68,12 +68,12 @@
 
 ### Latest Binance News
 
+- [Notice of Updates on the Dividend Adjustment Process of Multiple TradFi Perpetual Contracts](https://www.binance.com/en/support/announcement/detail/5c9953b2665c48bfbc2b21982b03a3ed)
+  - This is a Notice for the purposes of the Clearing Rules . Products and services referred to here may not be available in your region. Fellow Binancians, Unlike stocks, the leverag…
 - [Important Updates on Dividend Adjustment Process of SAMSUNGUSDT TradFi Perpetual Contract (2026-12-29)](https://www.binance.com/en/support/announcement/detail/f7484a1a6d9e4e119643720f7fef79d0)
   - This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians, As the dividend amount of SAMSUNGUSDT TradFi perpetu…
 - [Binance Exchange Extends Zero Maker Fee Promotion for bStocks Trading Pairs - 2026-12-24](https://www.binance.com/en/support/announcement/detail/2582135a0d584e3782ac7e17734ed957)
   - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance is excited…
-- [Binance Futures Updates Trading Fee Discount for TradFi Perps (2026-12-30)](https://www.binance.com/en/support/announcement/detail/fef6bd2449a542c8978de7a490b84d7d)
-  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Fellow Binancians, Binance Futures is updat…
 
 ### Latest Activities
 
