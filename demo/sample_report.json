@@ -1,6 +1,6 @@
 {
   "skill": "binance-alpha-assistant",
-  "generated_at": "2026-12-27T15:39:25.557666+00:00",
+  "generated_at": "2026-12-27T20:03:23.198692+00:00",
   "assumptions": {
     "participant_volume_standard": 8200,
     "alpha_kline_interval": "5m",
@@ -9,11 +9,11 @@
   },
   "quadruple_points": {
     "token_count": 6,
-    "total_volume_24h": 664067195.3614767,
-    "total_alpha_trade_quote_volume_24h": 664067195.3614767,
-    "total_alpha_trade_base_volume_24h": 12945413385.969997,
-    "total_token_list_volume24h": 22541167.446410894,
-    "estimated_participants": 80983.8043123752,
+    "total_volume_24h": 666297450.490264,
+    "total_alpha_trade_quote_volume_24h": 666297450.490264,
+    "total_alpha_trade_base_volume_24h": 13074134649.1,
+    "total_token_list_volume24h": 19873857.505321663,
+    "estimated_participants": 81255.78664515415,
     "volume_method": "alpha_trade_quote_volume_sum",
     "tokens": [
       {
@@ -31,15 +31,15 @@
         "alpha_trade_tickers": [
           {
             "symbol": "ALPHA_1297USDT",
-            "quote_volume24h": 659700484.3762821,
-            "base_volume24h": 12885851462.02,
-            "last_price": 0.0527507
+            "quote_volume24h": 662434129.0055915,
+            "base_volume24h": 13033528250.5,
+            "last_price": 0.04938597
           },
           {
             "symbol": "ALPHA_1297USDC",
-            "quote_volume24h": 267574.37165952,
-            "base_volume24h": 5048086.89,
-            "last_price": 0.05274336
+            "quote_volume24h": 183839.40609978,
+            "base_volume24h": 3594662.58,
+            "last_price": 0.04937467
           },
           {
             "symbol": "ALPHA_1297U",
@@ -49,21 +49,21 @@
           }
         ],
         "mul_point": 4,
-        "price": 0.05273066759640355,
-        "percent_change_24h": 0.46,
-        "volume24h": 5555820.834549992,
-        "token_list_volume24h": 5555820.834549992,
-        "display_volume24h": 659968058.9481916,
+        "price": 0.049418600346375074,
+        "percent_change_24h": -5.47,
+        "volume24h": 2975374.161166952,
+        "token_list_volume24h": 2975374.161166952,
+        "display_volume24h": 662617968.6119413,
         "display_volume_method": "alpha_trade_quote_volume",
-        "alpha_trade_quote_volume24h": 659968058.9481916,
-        "alpha_trade_base_volume24h": 12890899551.58,
-        "liquidity": 1170076.241352782,
-        "holders": 21647,
-        "count24h": 50386,
+        "alpha_trade_quote_volume24h": 662617968.6119413,
+        "alpha_trade_base_volume24h": 13037122915.75,
+        "liquidity": 1150661.8377668886,
+        "holders": 21652,
+        "count24h": 32115,
         "listing_time": "2026-12-09T11:00:00+00:00",
         "listing_time_ms": 1796814000000,
-        "amplitude_24h_pct": 35.03863201382913,
-        "estimated_participants": 80483.90962782825
+        "amplitude_24h_pct": 19.504640814134955,
+        "estimated_participants": 80807.06934291967
       },
       {
         "symbol": "DGAI",
@@ -80,15 +80,15 @@
         "alpha_trade_tickers": [
           {
             "symbol": "ALPHA_1185USDT",
-            "quote_volume24h": 2628642.16527146,
-            "base_volume24h": 3780498.11,
-            "last_price": 0.71387667
+            "quote_volume24h": 2434450.67363288,
+            "base_volume24h": 3480729.73,
+            "last_price": 0.71906595
           },
           {
             "symbol": "ALPHA_1185USDC",
-            "quote_volume24h": 4831.19842611,
-            "base_volume24h": 6990.75,
-            "last_price": 0.71370358
+            "quote_volume24h": 4907.54273327,
+            "base_volume24h": 7088.96,
+            "last_price": 0.71939909
           },
           {
             "symbol": "ALPHA_1185U",
@@ -98,64 +98,21 @@
           }
         ],
         "mul_point": 4,
-        "price": 0.7124734478404737,
-        "percent_change_24h": 2.66,
-        "volume24h": 10734759.289002728,
-        "token_list_volume24h": 10734759.289002728,
-        "display_volume24h": 2633477.60700803,
+        "price": 0.7186795653001634,
+        "percent_change_24h": 4.23,
+        "volume24h": 10738619.471627196,
+        "token_list_volume24h": 10738619.471627196,
+        "display_volume24h": 2439362.4596766103,
         "display_volume_method": "alpha_trade_quote_volume",
-        "alpha_trade_quote_volume24h": 2633477.60700803,
-        "alpha_trade_base_volume24h": 3787494.8899999997,
-        "liquidity": 2676367.5968663287,
-        "holders": 13972,
-        "count24h": 41391,
+        "alpha_trade_quote_volume24h": 2439362.4596766103,
+        "alpha_trade_base_volume24h": 3487824.7199999997,
+        "liquidity": 2687983.0956996223,
+        "holders": 13976,
+        "count24h": 41290,
         "listing_time": "2026-09-16T08:00:00+00:00",
         "listing_time_ms": 1789545600000,
-        "amplitude_24h_pct": 4.208770626831063,
-        "estimated_participants": 321.1558057326866
-      },
-      {
-        "symbol": "GWEI",
-        "name": "ETHGas",
-        "chain_id": "56",
-        "contract_address": "0x30117e4bc17d7b044194b76a38365c53b72f7d49",
-        "alpha_id": "ALPHA_588",
-        "alpha_trade_symbol": "ALPHA_588USDT",
-        "alpha_trade_symbols": [
-          "ALPHA_588USDT",
-          "ALPHA_588USDC",
-          "ALPHA_588U"
-        ],
-        "alpha_trade_tickers": [
-          {
-            "symbol": "ALPHA_588USDT",
-            "quote_volume24h": 693956.82048555,
-            "base_volume24h": 40520889.77,
-            "last_price": 0.01690063
-          },
-          {
-            "symbol": "ALPHA_588USDC",
-            "quote_volume24h": 100870.67812234,
-            "base_volume24h": 5945571.72,
-            "last_price": 0.01703343
-          }
-        ],
-        "mul_point": 4,
-        "price": 0.01687583894670287,
-        "percent_change_24h": -7.48,
-        "volume24h": 4365135.409060596,
-        "token_list_volume24h": 4365135.409060596,
-        "display_volume24h": 794827.49860789,
-        "display_volume_method": "alpha_trade_quote_volume",
-        "alpha_trade_quote_volume24h": 794827.49860789,
-        "alpha_trade_base_volume24h": 46466461.49,
-        "liquidity": 734655.0113800173,
-        "holders": 4758,
-        "count24h": 33598,
-        "listing_time": "2026-01-21T12:00:00+00:00",
-        "listing_time_ms": 1768996800000,
-        "amplitude_24h_pct": 15.815871180957544,
-        "estimated_participants": 96.93018275705975
+        "amplitude_24h_pct": 6.0298208165810205,
+        "estimated_participants": 297.48322678983055
       },
       {
         "symbol": "ARIA",
@@ -172,33 +129,76 @@
         "alpha_trade_tickers": [
           {
             "symbol": "ALPHA_332USDT",
-            "quote_volume24h": 529353.14715301,
-            "base_volume24h": 3264793.85,
-            "last_price": 0.16514362
+            "quote_volume24h": 581770.3038574,
+            "base_volume24h": 3574124.18,
+            "last_price": 0.16394769
           },
           {
             "symbol": "ALPHA_332USDC",
-            "quote_volume24h": 79.25414325,
-            "base_volume24h": 485.45,
-            "last_price": 0.16227216
+            "quote_volume24h": 1080.12041466,
+            "base_volume24h": 6541.1,
+            "last_price": 0.1649
           }
         ],
         "mul_point": 4,
-        "price": 0.1650404126789418,
-        "percent_change_24h": 4.12,
-        "volume24h": 353802.5215007715,
-        "token_list_volume24h": 353802.5215007715,
-        "display_volume24h": 529432.40129626,
+        "price": 0.16410837087612443,
+        "percent_change_24h": 3.43,
+        "volume24h": 369066.3322270451,
+        "token_list_volume24h": 369066.3322270451,
+        "display_volume24h": 582850.4242720599,
         "display_volume_method": "alpha_trade_quote_volume",
-        "alpha_trade_quote_volume24h": 529432.40129626,
-        "alpha_trade_base_volume24h": 3265279.3000000003,
-        "liquidity": 932992.906567149,
-        "holders": 80718,
-        "count24h": 9313,
+        "alpha_trade_quote_volume24h": 582850.4242720599,
+        "alpha_trade_base_volume24h": 3580665.2800000003,
+        "liquidity": 930696.6542700571,
+        "holders": 80717,
+        "count24h": 9881,
         "listing_time": "2025-08-21T12:00:00+00:00",
         "listing_time_ms": 1755777600000,
         "amplitude_24h_pct": 7.440290353954823,
-        "estimated_participants": 64.56492698734877
+        "estimated_participants": 71.07932003317804
+      },
+      {
+        "symbol": "GWEI",
+        "name": "ETHGas",
+        "chain_id": "56",
+        "contract_address": "0x30117e4bc17d7b044194b76a38365c53b72f7d49",
+        "alpha_id": "ALPHA_588",
+        "alpha_trade_symbol": "ALPHA_588USDT",
+        "alpha_trade_symbols": [
+          "ALPHA_588USDT",
+          "ALPHA_588USDC",
+          "ALPHA_588U"
+        ],
+        "alpha_trade_tickers": [
+          {
+            "symbol": "ALPHA_588USDT",
+            "quote_volume24h": 389134.89826241,
+            "base_volume24h": 23212426.46,
+            "last_price": 0.01665419
+          },
+          {
+            "symbol": "ALPHA_588USDC",
+            "quote_volume24h": 89348.22386302,
+            "base_volume24h": 5300975.86,
+            "last_price": 0.01662962
+          }
+        ],
+        "mul_point": 4,
+        "price": 0.016617787238092117,
+        "percent_change_24h": 0.82,
+        "volume24h": 3373887.7632057667,
+        "token_list_volume24h": 3373887.7632057667,
+        "display_volume24h": 478483.12212543003,
+        "display_volume_method": "alpha_trade_quote_volume",
+        "alpha_trade_quote_volume24h": 478483.12212543003,
+        "alpha_trade_base_volume24h": 28513402.32,
+        "liquidity": 730116.5765112175,
+        "holders": 4764,
+        "count24h": 26804,
+        "listing_time": "2026-01-21T12:00:00+00:00",
+        "listing_time_ms": 1768996800000,
+        "amplitude_24h_pct": 12.602545330505405,
+        "estimated_participants": 58.35160025919878
       },
       {
         "symbol": "O",
@@ -215,15 +215,15 @@
         "alpha_trade_tickers": [
           {
             "symbol": "ALPHA_991USDT",
-            "quote_volume24h": 105148.4061485,
-            "base_volume24h": 569849.37,
-            "last_price": 0.18430417
+            "quote_volume24h": 102906.78889552,
+            "base_volume24h": 556333.17,
+            "last_price": 0.18775917
           },
           {
             "symbol": "ALPHA_991USDC",
-            "quote_volume24h": 5982.15011389,
-            "base_volume24h": 32585.77,
-            "last_price": 0.18054464
+            "quote_volume24h": 14512.57152484,
+            "base_volume24h": 78301.58,
+            "last_price": 0.187
           },
           {
             "symbol": "ALPHA_991U",
@@ -233,21 +233,21 @@
           }
         ],
         "mul_point": 4,
-        "price": 0.18380566491004832,
-        "percent_change_24h": 2.39,
-        "volume24h": 209554.19236941013,
-        "token_list_volume24h": 209554.19236941013,
-        "display_volume24h": 111151.55651677,
+        "price": 0.1862580078477215,
+        "percent_change_24h": 0.38,
+        "volume24h": 209798.65655959654,
+        "token_list_volume24h": 209798.65655959654,
+        "display_volume24h": 117440.36067473999,
         "display_volume_method": "alpha_trade_quote_volume",
-        "alpha_trade_quote_volume24h": 111151.55651677,
-        "alpha_trade_base_volume24h": 602470.14,
-        "liquidity": 41153.193783340095,
-        "holders": 36392,
-        "count24h": 2370,
+        "alpha_trade_quote_volume24h": 117440.36067473999,
+        "alpha_trade_base_volume24h": 634669.75,
+        "liquidity": 42447.75940122602,
+        "holders": 36394,
+        "count24h": 2306,
         "listing_time": "2026-06-17T14:00:00+00:00",
         "listing_time_ms": 1781704800000,
-        "amplitude_24h_pct": 13.189031509403367,
-        "estimated_participants": 13.55506786789878
+        "amplitude_24h_pct": 11.086190843927954,
+        "estimated_participants": 14.321995204236584
       },
       {
         "symbol": "UB",
@@ -264,15 +264,15 @@
         "alpha_trade_tickers": [
           {
             "symbol": "ALPHA_370USDT",
-            "quote_volume24h": 25422.06058874,
-            "base_volume24h": 343429.17,
-            "last_price": 0.07582742
+            "quote_volume24h": 56333.52983342,
+            "base_volume24h": 744074.22,
+            "last_price": 0.07513916
           },
           {
             "symbol": "ALPHA_370USDC",
-            "quote_volume24h": 117.11760175,
-            "base_volume24h": 1637.84,
-            "last_price": 0.07754454
+            "quote_volume24h": 303.81007485,
+            "base_volume24h": 4035.5,
+            "last_price": 0.078
           },
           {
             "symbol": "ALPHA_370U",
@@ -282,26 +282,26 @@
           }
         ],
         "mul_point": 4,
-        "price": 0.07567048396022513,
-        "percent_change_24h": 6.8,
-        "volume24h": 1322095.1999273985,
-        "token_list_volume24h": 1322095.1999273985,
-        "display_volume24h": 30247.349856110002,
+        "price": 0.07527247251631747,
+        "percent_change_24h": 6.09,
+        "volume24h": 2207111.1205351097,
+        "token_list_volume24h": 2207111.1205351097,
+        "display_volume24h": 61345.51157389,
         "display_volume_method": "alpha_trade_quote_volume",
-        "alpha_trade_quote_volume24h": 30247.349856110002,
-        "alpha_trade_base_volume24h": 392128.57,
-        "liquidity": 2441200.458586125,
-        "holders": 68610,
-        "count24h": 6893,
+        "alpha_trade_quote_volume24h": 61345.51157389,
+        "alpha_trade_base_volume24h": 795171.28,
+        "liquidity": 2434683.741319073,
+        "holders": 68604,
+        "count24h": 11423,
         "listing_time": "2025-12-24T13:00:00+00:00",
         "listing_time_ms": 1766581200000,
-        "amplitude_24h_pct": 9.228385810213313,
-        "estimated_participants": 3.6887012019646344
+        "amplitude_24h_pct": 11.079996028552802,
+        "estimated_participants": 7.481159948035366
       }
     ]
   },
   "stable_candidates": {
-    "analyzed_count": 4,
+    "analyzed_count": 3,
     "recommendations": [
       {
         "symbol": "DGAI",
@@ -318,15 +318,15 @@
         "alpha_trade_tickers": [
           {
             "symbol": "ALPHA_1185USDT",
-            "quote_volume24h": 2628642.16527146,
-            "base_volume24h": 3780498.11,
-            "last_price": 0.71387667
+            "quote_volume24h": 2434450.67363288,
+            "base_volume24h": 3480729.73,
+            "last_price": 0.71906595
           },
           {
             "symbol": "ALPHA_1185USDC",
-            "quote_volume24h": 4831.19842611,
-            "base_volume24h": 6990.75,
-            "last_price": 0.71370358
+            "quote_volume24h": 4907.54273327,
+            "base_volume24h": 7088.96,
+            "last_price": 0.71939909
           },
           {
             "symbol": "ALPHA_1185U",
@@ -336,33 +336,33 @@
           }
         ],
         "mul_point": 4,
-        "price": 0.7124734478404737,
-        "percent_change_24h": 2.66,
-        "volume24h": 10734759.289002728,
-        "token_list_volume24h": 10734759.289002728,
-        "display_volume24h": 2633477.60700803,
+        "price": 0.7186795653001634,
+        "percent_change_24h": 4.23,
+        "volume24h": 10738619.471627196,
+        "token_list_volume24h": 10738619.471627196,
+        "display_volume24h": 2439362.4596766103,
         "display_volume_method": "alpha_trade_quote_volume",
-        "alpha_trade_quote_volume24h": 2633477.60700803,
-        "alpha_trade_base_volume24h": 3787494.8899999997,
-        "liquidity": 2676367.5968663287,
-        "holders": 13972,
-        "count24h": 41391,
+        "alpha_trade_quote_volume24h": 2439362.4596766103,
+        "alpha_trade_base_volume24h": 3487824.7199999997,
+        "liquidity": 2687983.0956996223,
+        "holders": 13976,
+        "count24h": 41290,
         "listing_time": "2026-09-16T08:00:00+00:00",
         "listing_time_ms": 1789545600000,
-        "amplitude_24h_pct": 4.208770626831063,
-        "estimated_participants": 321.1558057326866,
-        "realized_volatility_pct": 0.16970531472477235,
-        "amplitude_4h_pct": 2.5061536352296883,
-        "trend_4h_pct": 2.00415931658553,
-        "stable_volume24h": 2633477.60700803,
+        "amplitude_24h_pct": 6.0298208165810205,
+        "estimated_participants": 297.48322678983055,
+        "realized_volatility_pct": 0.15790553979164187,
+        "amplitude_4h_pct": 2.147296895282668,
+        "trend_4h_pct": 0.713522778777187,
+        "stable_volume24h": 2439362.4596766103,
         "audit_risk": "LOW",
         "audit_factor": 1.0,
-        "stability_score": 61.9,
+        "stability_score": 60.07,
         "reason": [
-          "Alpha Trade 24h 成交额 2,633,478，流动性 2,676,368",
-          "Alpha 列表口径 24h 成交额 10,734,759",
-          "短周期波动 0.17%",
-          "4h 振幅 2.51%",
+          "Alpha Trade 24h 成交额 2,439,362，流动性 2,687,983",
+          "Alpha 列表口径 24h 成交额 10,738,619",
+          "短周期波动 0.16%",
+          "4h 振幅 2.15%",
           "审计风险 LOW"
         ]
       },
@@ -381,45 +381,45 @@
         "alpha_trade_tickers": [
           {
             "symbol": "ALPHA_332USDT",
-            "quote_volume24h": 529353.14715301,
-            "base_volume24h": 3264793.85,
-            "last_price": 0.16514362
+            "quote_volume24h": 581770.3038574,
+            "base_volume24h": 3574124.18,
+            "last_price": 0.16394769
           },
           {
             "symbol": "ALPHA_332USDC",
-            "quote_volume24h": 79.25414325,
-            "base_volume24h": 485.45,
-            "last_price": 0.16227216
+            "quote_volume24h": 1080.12041466,
+            "base_volume24h": 6541.1,
+            "last_price": 0.1649
           }
         ],
         "mul_point": 4,
-        "price": 0.1650404126789418,
-        "percent_change_24h": 4.12,
-        "volume24h": 353802.5215007715,
-        "token_list_volume24h": 353802.5215007715,
-        "display_volume24h": 529432.40129626,
+        "price": 0.16410837087612443,
+        "percent_change_24h": 3.43,
+        "volume24h": 369066.3322270451,
+        "token_list_volume24h": 369066.3322270451,
+        "display_volume24h": 582850.4242720599,
         "display_volume_method": "alpha_trade_quote_volume",
-        "alpha_trade_quote_volume24h": 529432.40129626,
-        "alpha_trade_base_volume24h": 3265279.3000000003,
-        "liquidity": 932992.906567149,
-        "holders": 80718,
-        "count24h": 9313,
+        "alpha_trade_quote_volume24h": 582850.4242720599,
+        "alpha_trade_base_volume24h": 3580665.2800000003,
+        "liquidity": 930696.6542700571,
+        "holders": 80717,
+        "count24h": 9881,
         "listing_time": "2025-08-21T12:00:00+00:00",
         "listing_time_ms": 1755777600000,
         "amplitude_24h_pct": 7.440290353954823,
-        "estimated_participants": 64.56492698734877,
-        "realized_volatility_pct": 0.3316736240492355,
-        "amplitude_4h_pct": 3.655351702467945,
-        "trend_4h_pct": 0.4190399422964841,
-        "stable_volume24h": 529432.40129626,
+        "estimated_participants": 71.07932003317804,
+        "realized_volatility_pct": 0.4206032594696198,
+        "amplitude_4h_pct": 3.355337254411212,
+        "trend_4h_pct": -1.3627771146385803,
+        "stable_volume24h": 582850.4242720599,
         "audit_risk": "LOW",
         "audit_factor": 1.0,
-        "stability_score": 52.13,
+        "stability_score": 37.97,
         "reason": [
-          "Alpha Trade 24h 成交额 529,432，流动性 932,993",
-          "Alpha 列表口径 24h 成交额 353,803",
-          "短周期波动 0.33%",
-          "4h 振幅 3.66%",
+          "Alpha Trade 24h 成交额 582,850，流动性 930,697",
+          "Alpha 列表口径 24h 成交额 369,066",
+          "短周期波动 0.42%",
+          "4h 振幅 3.36%",
           "审计风险 LOW"
         ]
       },
@@ -438,15 +438,15 @@
         "alpha_trade_tickers": [
           {
             "symbol": "ALPHA_1297USDT",
-            "quote_volume24h": 659700484.3762821,
-            "base_volume24h": 12885851462.02,
-            "last_price": 0.0527507
+            "quote_volume24h": 662434129.0055915,
+            "base_volume24h": 13033528250.5,
+            "last_price": 0.04938597
           },
           {
             "symbol": "ALPHA_1297USDC",
-            "quote_volume24h": 267574.37165952,
-            "base_volume24h": 5048086.89,
-            "last_price": 0.05274336
+            "quote_volume24h": 183839.40609978,
+            "base_volume24h": 3594662.58,
+            "last_price": 0.04937467
           },
           {
             "symbol": "ALPHA_1297U",
@@ -456,91 +456,34 @@
           }
         ],
         "mul_point": 4,
-        "price": 0.05273066759640355,
-        "percent_change_24h": 0.46,
-        "volume24h": 5555820.834549992,
-        "token_list_volume24h": 5555820.834549992,
-        "display_volume24h": 659968058.9481916,
+        "price": 0.049418600346375074,
+        "percent_change_24h": -5.47,
+        "volume24h": 2975374.161166952,
+        "token_list_volume24h": 2975374.161166952,
+        "display_volume24h": 662617968.6119413,
         "display_volume_method": "alpha_trade_quote_volume",
-        "alpha_trade_quote_volume24h": 659968058.9481916,
-        "alpha_trade_base_volume24h": 12890899551.58,
-        "liquidity": 1170076.241352782,
-        "holders": 21647,
-        "count24h": 50386,
+        "alpha_trade_quote_volume24h": 662617968.6119413,
+        "alpha_trade_base_volume24h": 13037122915.75,
+        "liquidity": 1150661.8377668886,
+        "holders": 21652,
+        "count24h": 32115,
         "listing_time": "2026-12-09T11:00:00+00:00",
         "listing_time_ms": 1796814000000,
-        "amplitude_24h_pct": 35.03863201382913,
-        "estimated_participants": 80483.90962782825,
-        "realized_volatility_pct": 0.7657151933276413,
-        "amplitude_4h_pct": 8.24880084721821,
-        "trend_4h_pct": 4.074707666210364,
-        "stable_volume24h": 659968058.9481916,
+        "amplitude_24h_pct": 19.504640814134955,
+        "estimated_participants": 80807.06934291967,
+        "realized_volatility_pct": 0.5603800330709784,
+        "amplitude_4h_pct": 5.182601518190031,
+        "trend_4h_pct": -1.1136599037958828,
+        "stable_volume24h": 662617968.6119413,
         "audit_risk": "MID",
         "audit_factor": 0.6,
-        "stability_score": 49.03,
+        "stability_score": 35.23,
         "reason": [
-          "Alpha Trade 24h 成交额 659,968,059，流动性 1,170,076",
-          "Alpha 列表口径 24h 成交额 5,555,821",
-          "短周期波动 0.77%",
-          "4h 振幅 8.25%",
+          "Alpha Trade 24h 成交额 662,617,969，流动性 1,150,662",
+          "Alpha 列表口径 24h 成交额 2,975,374",
+          "短周期波动 0.56%",
+          "4h 振幅 5.18%",
           "审计风险 MID"
-        ]
-      },
-      {
-        "symbol": "GWEI",
-        "name": "ETHGas",
-        "chain_id": "56",
-        "contract_address": "0x30117e4bc17d7b044194b76a38365c53b72f7d49",
-        "alpha_id": "ALPHA_588",
-        "alpha_trade_symbol": "ALPHA_588USDT",
-        "alpha_trade_symbols": [
-          "ALPHA_588USDT",
-          "ALPHA_588USDC",
-          "ALPHA_588U"
-        ],
-        "alpha_trade_tickers": [
-          {
-            "symbol": "ALPHA_588USDT",
-            "quote_volume24h": 693956.82048555,
-            "base_volume24h": 40520889.77,
-            "last_price": 0.01690063
-          },
-          {
-            "symbol": "ALPHA_588USDC",
-            "quote_volume24h": 100870.67812234,
-            "base_volume24h": 5945571.72,
-            "last_price": 0.01703343
-          }
-        ],
-        "mul_point": 4,
-        "price": 0.01687583894670287,
-        "percent_change_24h": -7.48,
-        "volume24h": 4365135.409060596,
-        "token_list_volume24h": 4365135.409060596,
-        "display_volume24h": 794827.49860789,
-        "display_volume_method": "alpha_trade_quote_volume",
-        "alpha_trade_quote_volume24h": 794827.49860789,
-        "alpha_trade_base_volume24h": 46466461.49,
-        "liquidity": 734655.0113800173,
-        "holders": 4758,
-        "count24h": 33598,
-        "listing_time": "2026-01-21T12:00:00+00:00",
-        "listing_time_ms": 1768996800000,
-        "amplitude_24h_pct": 15.815871180957544,
-        "estimated_participants": 96.93018275705975,
-        "realized_volatility_pct": 1.0630098450397665,
-        "amplitude_4h_pct": 11.414432780290614,
-        "trend_4h_pct": 4.659269369293484,
-        "stable_volume24h": 794827.49860789,
-        "audit_risk": "LOW",
-        "audit_factor": 1.0,
-        "stability_score": 10.01,
-        "reason": [
-          "Alpha Trade 24h 成交额 794,827，流动性 734,655",
-          "Alpha 列表口径 24h 成交额 4,365,135",
-          "短周期波动 1.06%",
-          "4h 振幅 11.41%",
-          "审计风险 LOW"
         ]
       }
     ],
@@ -553,139 +496,139 @@
     "matched_contract_count": 229,
     "alerts": [
       {
-        "alpha_symbol": "SAHARA",
-        "futures_symbol": "SAHARAUSDT",
-        "price_change_percent_24h": 16.864,
-        "quote_volume_24h": 85144713.169481,
-        "funding_bps": -109.93549999999999,
-        "base_score": 129.87949691094977,
-        "open_interest_change_5m_pct": -0.9269680944566483,
-        "alert_score": 130.99,
-        "should_notify": true,
-        "reasons": [
-          "24h 涨跌 16.86%",
-          "24h 成交额 85,144,713",
-          "资金费率 -109.94 bps",
-          "5m 持仓变化 -0.93%"
-        ]
-      },
-      {
         "alpha_symbol": "MAGMA",
         "futures_symbol": "MAGMAUSDT",
-        "price_change_percent_24h": 123.296,
-        "quote_volume_24h": 447091924.04599,
-        "funding_bps": 6.973599999999999,
-        "base_score": 123.94391301532751,
-        "open_interest_change_5m_pct": 0.4509416099373942,
-        "alert_score": 124.49,
+        "price_change_percent_24h": 135.786,
+        "quote_volume_24h": 589833455.65698,
+        "funding_bps": 4.8712,
+        "base_score": 132.30848468510578,
+        "open_interest_change_5m_pct": -0.005337523539361566,
+        "alert_score": 132.31,
         "should_notify": true,
         "reasons": [
-          "24h 涨跌 123.30%",
-          "24h 成交额 447,091,924",
-          "资金费率 6.97 bps",
-          "5m 持仓变化 0.45%"
+          "24h 涨跌 135.79%",
+          "24h 成交额 589,833,456",
+          "资金费率 4.87 bps",
+          "5m 持仓变化 -0.01%"
         ]
       },
       {
-        "alpha_symbol": "HOLO",
-        "futures_symbol": "HOLOUSDT",
-        "price_change_percent_24h": 2.673,
-        "quote_volume_24h": 10891871.33418,
-        "funding_bps": -51.858399999999996,
-        "base_score": 64.2925855052179,
-        "open_interest_change_5m_pct": -0.173145801939234,
-        "alert_score": 64.5,
+        "alpha_symbol": "SAHARA",
+        "futures_symbol": "SAHARAUSDT",
+        "price_change_percent_24h": 10.678,
+        "quote_volume_24h": 91926902.757035,
+        "funding_bps": -46.392300000000006,
+        "base_score": 67.81504378141574,
+        "open_interest_change_5m_pct": 0.37272101557301873,
+        "alert_score": 68.26,
         "should_notify": true,
         "reasons": [
-          "24h 涨跌 2.67%",
-          "24h 成交额 10,891,871",
-          "资金费率 -51.86 bps",
-          "5m 持仓变化 -0.17%"
-        ]
-      },
-      {
-        "alpha_symbol": "AIOT",
-        "futures_symbol": "AIOTUSDT",
-        "price_change_percent_24h": 40.374,
-        "quote_volume_24h": 64663525.85794,
-        "funding_bps": 0.5,
-        "base_score": 49.93265063899128,
-        "open_interest_change_5m_pct": 1.1034442027047398,
-        "alert_score": 51.26,
-        "should_notify": true,
-        "reasons": [
-          "24h 涨跌 40.37%",
-          "24h 成交额 64,663,526",
-          "资金费率 0.50 bps",
-          "5m 持仓变化 1.10%"
+          "24h 涨跌 10.68%",
+          "24h 成交额 91,926,903",
+          "资金费率 -46.39 bps",
+          "5m 持仓变化 0.37%"
         ]
       },
       {
         "alpha_symbol": "BIGTIME",
         "futures_symbol": "BIGTIMEUSDT",
-        "price_change_percent_24h": 18.832,
-        "quote_volume_24h": 367711375.20584,
-        "funding_bps": -16.5422,
-        "base_score": 48.797695543089716,
-        "open_interest_change_5m_pct": 0.5395682834118176,
-        "alert_score": 49.45,
+        "price_change_percent_24h": 22.426,
+        "quote_volume_24h": 391383398.943955,
+        "funding_bps": -27.7588,
+        "base_score": 61.82744528115501,
+        "open_interest_change_5m_pct": -0.14035442275701637,
+        "alert_score": 62.0,
         "should_notify": true,
         "reasons": [
-          "24h 涨跌 18.83%",
-          "24h 成交额 367,711,375",
-          "资金费率 -16.54 bps",
-          "5m 持仓变化 0.54%"
+          "24h 涨跌 22.43%",
+          "24h 成交额 391,383,399",
+          "资金费率 -27.76 bps",
+          "5m 持仓变化 -0.14%"
         ]
       },
       {
-        "alpha_symbol": "MIRA",
-        "futures_symbol": "MIRAUSDT",
-        "price_change_percent_24h": 4.958,
-        "quote_volume_24h": 12511778.17223,
-        "funding_bps": -31.509900000000002,
-        "base_score": 47.93941187909684,
-        "open_interest_change_5m_pct": -0.206823107331644,
-        "alert_score": 48.19,
+        "alpha_symbol": "AIOT",
+        "futures_symbol": "AIOTUSDT",
+        "price_change_percent_24h": 32.251,
+        "quote_volume_24h": 109364661.25411,
+        "funding_bps": 0.5,
+        "base_score": 43.93632942664249,
+        "open_interest_change_5m_pct": 0.9004914264696184,
+        "alert_score": 45.02,
         "should_notify": true,
         "reasons": [
-          "24h 涨跌 4.96%",
-          "24h 成交额 12,511,778",
-          "资金费率 -31.51 bps",
-          "5m 持仓变化 -0.21%"
-        ]
-      },
-      {
-        "alpha_symbol": "MIRA",
-        "futures_symbol": "MIRAUSDT",
-        "price_change_percent_24h": 4.958,
-        "quote_volume_24h": 12511778.17223,
-        "funding_bps": -31.509900000000002,
-        "base_score": 47.93941187909684,
-        "open_interest_change_5m_pct": -0.206823107331644,
-        "alert_score": 48.19,
-        "should_notify": true,
-        "reasons": [
-          "24h 涨跌 4.96%",
-          "24h 成交额 12,511,778",
-          "资金费率 -31.51 bps",
-          "5m 持仓变化 -0.21%"
+          "24h 涨跌 32.25%",
+          "24h 成交额 109,364,661",
+          "资金费率 0.50 bps",
+          "5m 持仓变化 0.90%"
         ]
       },
       {
         "alpha_symbol": "BTW",
         "futures_symbol": "BTWUSDT",
-        "price_change_percent_24h": -18.209,
-        "quote_volume_24h": 177404270.7546,
-        "funding_bps": -4.7027,
-        "base_score": 36.94735095541089,
-        "open_interest_change_5m_pct": 0.18126459164751196,
-        "alert_score": 37.16,
+        "price_change_percent_24h": -27.606,
+        "quote_volume_24h": 186149320.7751,
+        "funding_bps": 0.42379999999999995,
+        "base_score": 40.65991520297119,
+        "open_interest_change_5m_pct": 0.10211942463149715,
+        "alert_score": 40.78,
         "should_notify": true,
         "reasons": [
-          "24h 涨跌 -18.21%",
-          "24h 成交额 177,404,271",
-          "资金费率 -4.70 bps",
-          "5m 持仓变化 0.18%"
+          "24h 涨跌 -27.61%",
+          "24h 成交额 186,149,321",
+          "资金费率 0.42 bps",
+          "5m 持仓变化 0.10%"
+        ]
+      },
+      {
+        "alpha_symbol": "HOME",
+        "futures_symbol": "HOMEUSDT",
+        "price_change_percent_24h": 19.36,
+        "quote_volume_24h": 179802778.426701,
+        "funding_bps": 2.6223,
+        "base_score": 36.008622076574945,
+        "open_interest_change_5m_pct": -0.07214943215135827,
+        "alert_score": 36.1,
+        "should_notify": true,
+        "reasons": [
+          "24h 涨跌 19.36%",
+          "24h 成交额 179,802,778",
+          "资金费率 2.62 bps",
+          "5m 持仓变化 -0.07%"
+        ]
+      },
+      {
+        "alpha_symbol": "ICNT",
+        "futures_symbol": "ICNTUSDT",
+        "price_change_percent_24h": -16.292,
+        "quote_volume_24h": 28950490.5424,
+        "funding_bps": 0.30729999999999996,
+        "base_score": 29.72581303915983,
+        "open_interest_change_5m_pct": 0.1931145508570431,
+        "alert_score": 29.96,
+        "should_notify": true,
+        "reasons": [
+          "24h 涨跌 -16.29%",
+          "24h 成交额 28,950,491",
+          "资金费率 0.31 bps",
+          "5m 持仓变化 0.19%"
+        ]
+      },
+      {
+        "alpha_symbol": "CFG",
+        "futures_symbol": "CFGUSDT",
+        "price_change_percent_24h": 4.838,
+        "quote_volume_24h": 21520533.18086,
+        "funding_bps": -10.845099999999999,
+        "base_score": 29.76326665933,
+        "open_interest_change_5m_pct": 0.0034224246428848915,
+        "alert_score": 29.77,
+        "should_notify": true,
+        "reasons": [
+          "24h 涨跌 4.84%",
+          "24h 成交额 21,520,533",
+          "资金费率 -10.85 bps",
+          "5m 持仓变化 0.00%"
         ]
       }
     ]
