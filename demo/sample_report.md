@@ -1,58 +1,58 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-12-28T22:40:04.568726+00:00
+- 生成时间：2026-12-29T04:25:24.398698+00:00
 - 四倍分代币数：6
-- 四倍分 24h 总成交额：645808791.14
+- 四倍分 24h 总成交额：655315812.76
 - 成交额口径：alpha_trade_quote_volume_sum
-- 估算参与人数：78757（按 8200 / 人）
+- 估算参与人数：79917（按 8200 / 人）
 
 ## 四倍分代币
 
-- STRN | Alpha Trade 成交额 643102194.46 | 列表口径 1846064.38 | 涨跌 -4.26% | 振幅 16.35% | 估算人数 78427
-- DGAI | Alpha Trade 成交额 1354188.94 | 列表口径 10505695.72 | 涨跌 0.34% | 振幅 2.70% | 估算人数 165
-- ARIA | Alpha Trade 成交额 896836.89 | 列表口径 422489.78 | 涨跌 0.70% | 振幅 4.30% | 估算人数 109
-- GWEI | Alpha Trade 成交额 272079.92 | 列表口径 2939987.18 | 涨跌 4.34% | 振幅 9.97% | 估算人数 33
-- O | Alpha Trade 成交额 173916.68 | 列表口径 280858.63 | 涨跌 -13.86% | 振幅 22.57% | 估算人数 21
-- UB | Alpha Trade 成交额 9574.26 | 列表口径 1670436.59 | 涨跌 -2.62% | 振幅 6.28% | 估算人数 1
+- STRN | Alpha Trade 成交额 652921291.98 | 列表口径 1578634.63 | 涨跌 -1.91% | 振幅 13.13% | 估算人数 79625
+- DGAI | Alpha Trade 成交额 1200393.60 | 列表口径 10442295.79 | 涨跌 0.19% | 振幅 2.97% | 估算人数 146
+- ARIA | Alpha Trade 成交额 805817.63 | 列表口径 381911.89 | 涨跌 1.16% | 振幅 4.24% | 估算人数 98
+- GWEI | Alpha Trade 成交额 245810.15 | 列表口径 2830436.00 | 涨跌 2.87% | 振幅 9.97% | 估算人数 30
+- O | Alpha Trade 成交额 134960.90 | 列表口径 309455.37 | 涨跌 -4.17% | 振幅 13.78% | 估算人数 16
+- UB | Alpha Trade 成交额 7538.50 | 列表口径 1577312.02 | 涨跌 0.78% | 振幅 5.34% | 估算人数 1
 
 ## 稳定刷分推荐
 
-- DGAI | 分数 59.75 | Alpha Trade 成交额 1354188.94 | 波动 0.08% | 4h 振幅 0.87% | 审计 LOW
-  - Alpha Trade 24h 成交额 1,354,189，流动性 2,686,772
-  - Alpha 列表口径 24h 成交额 10,505,696
-  - 短周期波动 0.08%
-  - 4h 振幅 0.87%
+- DGAI | 分数 60.02 | Alpha Trade 成交额 1200393.60 | 波动 0.13% | 4h 振幅 1.50% | 审计 LOW
+  - Alpha Trade 24h 成交额 1,200,394，流动性 2,684,960
+  - Alpha 列表口径 24h 成交额 10,442,296
+  - 短周期波动 0.13%
+  - 4h 振幅 1.50%
   - 审计风险 LOW
-- ARIA | 分数 53.85 | Alpha Trade 成交额 896836.89 | 波动 0.12% | 4h 振幅 0.70% | 审计 LOW
-  - Alpha Trade 24h 成交额 896,837，流动性 921,255
-  - Alpha 列表口径 24h 成交额 422,490
-  - 短周期波动 0.12%
-  - 4h 振幅 0.70%
-  - 审计风险 LOW
-- STRN | 分数 35.07 | Alpha Trade 成交额 643102194.46 | 波动 0.65% | 4h 振幅 6.98% | 审计 MID
-  - Alpha Trade 24h 成交额 643,102,194，流动性 1,128,304
-  - Alpha 列表口径 24h 成交额 1,846,064
-  - 短周期波动 0.65%
-  - 4h 振幅 6.98%
+- STRN | 分数 35.02 | Alpha Trade 成交额 652921291.98 | 波动 0.26% | 4h 振幅 2.82% | 审计 MID
+  - Alpha Trade 24h 成交额 652,921,292，流动性 1,136,412
+  - Alpha 列表口径 24h 成交额 1,578,635
+  - 短周期波动 0.26%
+  - 4h 振幅 2.82%
   - 审计风险 MID
+- ARIA | 分数 34.57 | Alpha Trade 成交额 805817.63 | 波动 0.25% | 4h 振幅 1.84% | 审计 LOW
+  - Alpha Trade 24h 成交额 805,818，流动性 924,716
+  - Alpha 列表口径 24h 成交额 381,912
+  - 短周期波动 0.25%
+  - 4h 振幅 1.84%
+  - 审计风险 LOW
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：229
-- MAGMA / MAGMAUSDT | 24h 涨跌 155.39% | 资金费率 5.83 bps | 5m 持仓变化 0.05% | 建议通知
-- HOME / HOMEUSDT | 24h 涨跌 55.70% | 资金费率 0.50 bps | 5m 持仓变化 -0.07% | 建议通知
-- BARD / BARDUSDT | 24h 涨跌 10.05% | 资金费率 -32.41 bps | 5m 持仓变化 -0.09% | 建议通知
-- ICNT / ICNTUSDT | 24h 涨跌 40.21% | 资金费率 -1.90 bps | 5m 持仓变化 0.68% | 建议通知
-- HOLO / HOLOUSDT | 24h 涨跌 9.95% | 资金费率 -29.43 bps | 5m 持仓变化 -0.35% | 建议通知
-- BANK / BANKUSDT | 24h 涨跌 38.90% | 资金费率 0.50 bps | 5m 持仓变化 -0.48% | 建议通知
-- SKYAI / SKYAIUSDT | 24h 涨跌 -35.91% | 资金费率 0.81 bps | 5m 持仓变化 -0.16% | 建议通知
-- HUMA / HUMAUSDT | 24h 涨跌 10.47% | 资金费率 -20.43 bps | 5m 持仓变化 -0.66% | 建议通知
+- MAGMA / MAGMAUSDT | 24h 涨跌 111.18% | 资金费率 1.66 bps | 5m 持仓变化 0.31% | 建议通知
+- BARD / BARDUSDT | 24h 涨跌 16.63% | 资金费率 -50.13 bps | 5m 持仓变化 0.09% | 建议通知
+- HYPER / HYPERUSDT | 24h 涨跌 8.92% | 资金费率 -39.71 bps | 5m 持仓变化 0.24% | 建议通知
+- HOME / HOMEUSDT | 24h 涨跌 44.18% | 资金费率 1.24 bps | 5m 持仓变化 -0.01% | 建议通知
+- BTW / BTWUSDT | 24h 涨跌 -3.77% | 资金费率 -37.50 bps | 5m 持仓变化 -0.28% | 建议通知
+- TRUST / TRUSTUSDT | 24h 涨跌 38.56% | 资金费率 4.88 bps | 5m 持仓变化 -0.44% | 建议通知
+- SKYAI / SKYAIUSDT | 24h 涨跌 -41.77% | 资金费率 1.00 bps | 5m 持仓变化 0.20% | 建议通知
+- BANK / BANKUSDT | 24h 涨跌 39.26% | 资金费率 0.50 bps | 5m 持仓变化 0.42% | 建议通知
 
 ## Alpha 日报
 
 - 官方最新上新关注：Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23
 - Latest Binance News：Update on the Collateral Ratio Under Cross Margin and Portfolio Margin (2026-12-31)
-- Latest Activities：Word of the Day: Test Your Knowledge on “Binance Year in Review 2026” to Unlock BNB Rewards!
+- Latest Activities：Binance Earn: Make Your First Subscription and Enjoy an Additional 10% APR Boost on Selected Featured ETFs
 
 ### 最近 Alpha 上线
 
@@ -77,12 +77,12 @@
 
 ### Latest Activities
 
+- [Binance Earn: Make Your First Subscription and Enjoy an Additional 10% APR Boost on Selected Featured ETFs](https://www.binance.com/en/support/announcement/detail/c0f4f1a60ae24c838fa4b99cd401714d)
+  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancia…
 - [Word of the Day: Test Your Knowledge on “Binance Year in Review 2026” to Unlock BNB Rewards!](https://www.binance.com/en/support/announcement/detail/005ecf6c613d4618a9395fc49d0a4944)
   - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Disclaimer: This is not available for…
 - [Binance Alpha Trading Competition: Trade Capricorn (APR) and Share $200K Worth of Rewards (2026-12-24)](https://www.binance.com/en/support/announcement/detail/2b19e6b993cd4370be0ada8fdb8c43fe)
   - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians,&nbsp; Binance Wall…
-- [Spot Trading Tournament Season 19: Trade to Share Up to 200,000 USDC Token Vouchers](https://www.binance.com/en/support/announcement/detail/3a7fea8d64e1470c933d322c0658a781)
-  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Disclaimer: This is not available for users…
 
 ## Warnings
 
