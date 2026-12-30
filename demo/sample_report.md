@@ -1,53 +1,53 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-12-30T01:39:47.605558+00:00
+- 生成时间：2026-12-30T08:41:10.670151+00:00
 - 四倍分代币数：7
-- 四倍分 24h 总成交额：656015374.81
+- 四倍分 24h 总成交额：654985799.02
 - 成交额口径：alpha_trade_quote_volume_sum
-- 估算参与人数：80002（按 8200 / 人）
+- 估算参与人数：79876（按 8200 / 人）
 
 ## 四倍分代币
 
-- STRN | Alpha Trade 成交额 653663888.19 | 列表口径 1306584.55 | 涨跌 -1.34% | 振幅 9.78% | 估算人数 79715
-- DGAI | Alpha Trade 成交额 1317360.98 | 列表口径 9967444.47 | 涨跌 -0.07% | 振幅 2.05% | 估算人数 161
-- COAI | Alpha Trade 成交额 359012.12 | 列表口径 2889874.78 | 涨跌 -7.31% | 振幅 19.52% | 估算人数 44
-- ARIA | Alpha Trade 成交额 324039.83 | 列表口径 8300598.99 | 涨跌 -15.73% | 振幅 22.34% | 估算人数 40
-- GWEI | Alpha Trade 成交额 198776.29 | 列表口径 1317802.45 | 涨跌 -1.74% | 振幅 8.66% | 估算人数 24
-- O | Alpha Trade 成交额 129710.66 | 列表口径 207645.50 | 涨跌 -5.84% | 振幅 20.20% | 估算人数 16
-- UB | Alpha Trade 成交额 22586.73 | 列表口径 1420544.73 | 涨跌 4.47% | 振幅 5.85% | 估算人数 3
+- STRN | Alpha Trade 成交额 651804856.59 | 列表口径 1195902.15 | 涨跌 1.15% | 振幅 9.78% | 估算人数 79488
+- DGAI | Alpha Trade 成交额 2009077.85 | 列表口径 9924803.43 | 涨跌 -0.84% | 振幅 1.95% | 估算人数 245
+- COAI | Alpha Trade 成交额 385151.61 | 列表口径 3024752.78 | 涨跌 -6.08% | 振幅 16.44% | 估算人数 47
+- ARIA | Alpha Trade 成交额 345687.46 | 列表口径 11460640.52 | 涨跌 -16.39% | 振幅 23.48% | 估算人数 42
+- GWEI | Alpha Trade 成交额 312854.30 | 列表口径 1756503.55 | 涨跌 -8.70% | 振幅 14.44% | 估算人数 38
+- O | Alpha Trade 成交额 103011.57 | 列表口径 158065.36 | 涨跌 -6.25% | 振幅 13.48% | 估算人数 13
+- UB | Alpha Trade 成交额 25159.64 | 列表口径 1429554.32 | 涨跌 1.80% | 振幅 4.22% | 估算人数 3
 
 ## 稳定刷分推荐
 
-- DGAI | 分数 60.00 | Alpha Trade 成交额 1317360.98 | 波动 0.08% | 4h 振幅 0.67% | 审计 LOW
-  - Alpha Trade 24h 成交额 1,317,361，流动性 2,685,785
-  - Alpha 列表口径 24h 成交额 9,967,444
-  - 短周期波动 0.08%
-  - 4h 振幅 0.67%
+- DGAI | 分数 60.00 | Alpha Trade 成交额 2009077.85 | 波动 0.13% | 4h 振幅 0.96% | 审计 LOW
+  - Alpha Trade 24h 成交额 2,009,078，流动性 2,679,461
+  - Alpha 列表口径 24h 成交额 9,924,803
+  - 短周期波动 0.13%
+  - 4h 振幅 0.96%
   - 审计风险 LOW
-- STRN | 分数 46.00 | Alpha Trade 成交额 653663888.19 | 波动 0.45% | 4h 振幅 4.42% | 审计 MID
-  - Alpha Trade 24h 成交额 653,663,888，流动性 1,132,343
-  - Alpha 列表口径 24h 成交额 1,306,585
-  - 短周期波动 0.45%
-  - 4h 振幅 4.42%
+- STRN | 分数 46.00 | Alpha Trade 成交额 651804856.59 | 波动 0.33% | 4h 振幅 3.40% | 审计 MID
+  - Alpha Trade 24h 成交额 651,804,857，流动性 1,134,793
+  - Alpha 列表口径 24h 成交额 1,195,902
+  - 短周期波动 0.33%
+  - 4h 振幅 3.40%
   - 审计风险 MID
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：229
-- MAGMA / MAGMAUSDT | 24h 涨跌 258.05% | 资金费率 32.63 bps | 5m 持仓变化 -0.00% | 建议通知
-- SKYAI / SKYAIUSDT | 24h 涨跌 -64.94% | 资金费率 -61.68 bps | 5m 持仓变化 1.86% | 建议通知
-- CLO / CLOUSDT | 24h 涨跌 79.30% | 资金费率 7.14 bps | 5m 持仓变化 1.39% | 建议通知
-- BTW / BTWUSDT | 24h 涨跌 -30.93% | 资金费率 -18.16 bps | 5m 持仓变化 0.15% | 建议通知
-- PLAY / PLAYUSDT | 24h 涨跌 30.37% | 资金费率 10.63 bps | 5m 持仓变化 0.08% | 建议通知
-- PLAY / PLAYUSDT | 24h 涨跌 30.37% | 资金费率 10.63 bps | 5m 持仓变化 0.08% | 建议通知
-- HYPER / HYPERUSDT | 24h 涨跌 -6.45% | 资金费率 -31.44 bps | 5m 持仓变化 -1.23% | 建议通知
-- ICNT / ICNTUSDT | 24h 涨跌 31.95% | 资金费率 -5.66 bps | 5m 持仓变化 0.60% | 建议通知
+- MAGMA / MAGMAUSDT | 24h 涨跌 386.09% | 资金费率 30.98 bps | 5m 持仓变化 0.00% | 建议通知
+- SKYAI / SKYAIUSDT | 24h 涨跌 -54.30% | 资金费率 0.50 bps | 5m 持仓变化 0.92% | 建议通知
+- YB / YBUSDT | 24h 涨跌 31.97% | 资金费率 -15.85 bps | 5m 持仓变化 0.01% | 建议通知
+- AIO / AIOUSDT | 24h 涨跌 42.65% | 资金费率 4.85 bps | 5m 持仓变化 -0.22% | 建议通知
+- AIO / AIOUSDT | 24h 涨跌 42.65% | 资金费率 4.85 bps | 5m 持仓变化 -0.22% | 建议通知
+- FHE / FHEUSDT | 24h 涨跌 28.57% | 资金费率 0.50 bps | 5m 持仓变化 1.04% | 建议通知
+- HOME / HOMEUSDT | 24h 涨跌 23.62% | 资金费率 0.50 bps | 5m 持仓变化 -0.05% | 建议通知
+- RIVER / RIVERUSDT | 24h 涨跌 22.67% | 资金费率 2.37 bps | 5m 持仓变化 0.10% | 建议通知
 
 ## Alpha 日报
 
 - 官方最新上新关注：Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23
-- Latest Binance News：Binance Will Support Potential Excise Distribution for EWY, EWZ, EWZS, EWT, EWJ, IWM, SOXX, IGV, ARTY, SQQQ, TQQQ, UVXY, SPY via bStocks
-- Latest Activities：Binance Alpha Trading Competition: Trade UnifAI Network (UAI) and Share $200K Worth of Rewards (2026-12-29)
+- Latest Binance News：Binance Will Support Potential Excise Distribution for EWY, EWZ, EWZS, EWT, EWJ, IWM, SOXX, IGV, ARTY, SMH, SQQQ, TQQQ, UVXY, SPY via bStocks
+- Latest Activities：Spot Trading Tournament Season 20: Trade to Share Up to 1,000,000 GENIUS Token Vouchers
 
 ### 最近 Alpha 上线
 
@@ -63,7 +63,7 @@
 
 ### Latest Binance News
 
-- [Binance Will Support Potential Excise Distribution for EWY, EWZ, EWZS, EWT, EWJ, IWM, SOXX, IGV, ARTY, SQQQ, TQQQ, UVXY, SPY via bStocks](https://www.binance.com/en/support/announcement/detail/3f7de2456e69446da2d40a470b86956b)
+- [Binance Will Support Potential Excise Distribution for EWY, EWZ, EWZS, EWT, EWJ, IWM, SOXX, IGV, ARTY, SMH, SQQQ, TQQQ, UVXY, SPY via bStocks](https://www.binance.com/en/support/announcement/detail/3f7de2456e69446da2d40a470b86956b)
   - This is a general announcement. Products and services referred to here may not be available in your region. bStocks are offered through an Approved Prospectus in the ADGM and are…
 - [Update on the Leverage & Margin Tiers of USDⓈ-M Perpetual Contracts (2026-12-31)](https://www.binance.com/en/support/announcement/detail/5fcd43a991f3444ab7ba748f3f315f6c)
   - This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians, Binance Futures will update the leverage and margin…
@@ -72,12 +72,12 @@
 
 ### Latest Activities
 
-- [Binance Alpha Trading Competition: Trade UnifAI Network (UAI) and Share $200K Worth of Rewards (2026-12-29)](https://www.binance.com/en/support/announcement/detail/fc4721806b9f42d1a8e96a9726a017fa)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancians, Binance Wallet is excite…
-- [Trade Futures & Win This December: Complete Tasks to Share 200 BNB in Rewards!](https://www.binance.com/en/support/announcement/detail/757360312d004fe0be914e74930cea9b)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians, Binance Futures is launching a new promotion for all…
-- [Binance Options: Zero Exercise Fee on Daily Options (2026-12-30)](https://www.binance.com/en/support/announcement/detail/c2c569f5314d479bb28c072563740b3a)
-  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Fellow Binancians, Binance Options is runni…
+- [Spot Trading Tournament Season 20: Trade to Share Up to 1,000,000 GENIUS Token Vouchers](https://www.binance.com/en/support/announcement/detail/07139effa8de4ab2b16f23a35f8e4df1)
+  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Disclaimer: This is not available for users…
+- [Binance New Year Festival: Light Up 2027 and Share the 3,000,000 USDC Reward Pool](https://www.binance.com/en/support/announcement/detail/0383e866b118479faa2661029b341d1c)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, The New Year firew…
+- [Binance Earn Holiday Season: Share $1.5 Million Worth of NIGHT Rewards](https://www.binance.com/en/support/announcement/detail/79d88e9ee42d4fc9a569d09be6aafea8)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancians, Binance Earn is thrilled…
 
 ## Warnings
 
