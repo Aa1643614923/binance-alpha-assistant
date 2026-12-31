@@ -1,60 +1,60 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-12-31T02:58:56.296504+00:00
+- 生成时间：2026-12-31T10:33:04.032116+00:00
 - 四倍分代币数：8
-- 四倍分 24h 总成交额：666740052.36
+- 四倍分 24h 总成交额：651476471.39
 - 成交额口径：alpha_trade_quote_volume_sum
-- 估算参与人数：81310（按 8200 / 人）
+- 估算参与人数：79448（按 8200 / 人）
 
 ## 四倍分代币
 
-- STRN | Alpha Trade 成交额 660370936.48 | 列表口径 931345.84 | 涨跌 1.96% | 振幅 8.97% | 估算人数 80533
-- COLLECT | Alpha Trade 成交额 2810505.94 | 列表口径 15787137.35 | 涨跌 26.04% | 振幅 54.63% | 估算人数 343
-- DGAI | Alpha Trade 成交额 2784071.87 | 列表口径 10373057.70 | 涨跌 0.03% | 振幅 5.08% | 估算人数 340
-- GWEI | Alpha Trade 成交额 359910.86 | 列表口径 1944564.92 | 涨跌 -10.67% | 振幅 18.86% | 估算人数 44
-- ARIA | Alpha Trade 成交额 237761.55 | 列表口径 21701492.68 | 涨跌 -5.64% | 振幅 17.75% | 估算人数 29
-- COAI | Alpha Trade 成交额 104774.64 | 列表口径 1388304.86 | 涨跌 3.38% | 振幅 8.81% | 估算人数 13
-- O | Alpha Trade 成交额 47548.85 | 列表口径 63888.98 | 涨跌 1.81% | 振幅 6.58% | 估算人数 6
-- UB | Alpha Trade 成交额 24542.18 | 列表口径 2031604.87 | 涨跌 6.84% | 振幅 10.49% | 估算人数 3
+- STRN | Alpha Trade 成交额 644765538.58 | 列表口径 854449.30 | 涨跌 -0.61% | 振幅 8.97% | 估算人数 78630
+- COLLECT | Alpha Trade 成交额 3668683.52 | 列表口径 25366294.28 | 涨跌 37.76% | 振幅 63.82% | 估算人数 447
+- DGAI | Alpha Trade 成交额 2502758.85 | 列表口径 10146851.94 | 涨跌 -0.52% | 振幅 5.53% | 估算人数 305
+- GWEI | Alpha Trade 成交额 233212.89 | 列表口径 1141713.36 | 涨跌 -3.50% | 振幅 7.78% | 估算人数 28
+- ARIA | Alpha Trade 成交额 147632.83 | 列表口径 19297608.25 | 涨跌 -0.09% | 振幅 13.36% | 估算人数 18
+- COAI | Alpha Trade 成交额 69979.57 | 列表口径 1299075.24 | 涨跌 0.77% | 振幅 7.49% | 估算人数 9
+- O | Alpha Trade 成交额 65762.83 | 列表口径 108240.88 | 涨跌 -3.82% | 振幅 21.05% | 估算人数 8
+- UB | Alpha Trade 成交额 22902.32 | 列表口径 2278638.56 | 涨跌 3.98% | 振幅 8.41% | 估算人数 3
 
 ## 稳定刷分推荐
 
-- DGAI | 分数 60.00 | Alpha Trade 成交额 2784071.87 | 波动 0.11% | 4h 振幅 0.97% | 审计 LOW
-  - Alpha Trade 24h 成交额 2,784,072，流动性 2,685,265
-  - Alpha 列表口径 24h 成交额 10,373,058
+- DGAI | 分数 60.00 | Alpha Trade 成交额 2502758.85 | 波动 0.11% | 4h 振幅 0.79% | 审计 LOW
+  - Alpha Trade 24h 成交额 2,502,759，流动性 2,674,716
+  - Alpha 列表口径 24h 成交额 10,146,852
   - 短周期波动 0.11%
-  - 4h 振幅 0.97%
+  - 4h 振幅 0.79%
   - 审计风险 LOW
-- STRN | 分数 50.06 | Alpha Trade 成交额 660370936.48 | 波动 0.30% | 4h 振幅 3.44% | 审计 MID
-  - Alpha Trade 24h 成交额 660,370,936，流动性 1,136,942
-  - Alpha 列表口径 24h 成交额 931,346
-  - 短周期波动 0.30%
-  - 4h 振幅 3.44%
+- STRN | 分数 59.78 | Alpha Trade 成交额 644765538.58 | 波动 0.29% | 4h 振幅 2.83% | 审计 MID
+  - Alpha Trade 24h 成交额 644,765,539，流动性 1,133,989
+  - Alpha 列表口径 24h 成交额 854,449
+  - 短周期波动 0.29%
+  - 4h 振幅 2.83%
   - 审计风险 MID
-- COLLECT | 分数 42.75 | Alpha Trade 成交额 2810505.94 | 波动 0.53% | 4h 振幅 6.04% | 审计 LOW
-  - Alpha Trade 24h 成交额 2,810,506，流动性 2,511,387
-  - Alpha 列表口径 24h 成交额 15,787,137
-  - 短周期波动 0.53%
-  - 4h 振幅 6.04%
+- COLLECT | 分数 43.59 | Alpha Trade 成交额 3668683.52 | 波动 1.53% | 4h 振幅 13.56% | 审计 LOW
+  - Alpha Trade 24h 成交额 3,668,684，流动性 2,562,459
+  - Alpha 列表口径 24h 成交额 25,366,294
+  - 短周期波动 1.53%
+  - 4h 振幅 13.56%
   - 审计风险 LOW
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：229
-- PROVE / PROVEUSDT | 24h 涨跌 35.77% | 资金费率 -171.64 bps | 5m 持仓变化 0.12% | 建议通知
-- BTW / BTWUSDT | 24h 涨跌 -16.96% | 资金费率 -26.14 bps | 5m 持仓变化 0.30% | 建议通知
-- PLAY / PLAYUSDT | 24h 涨跌 -24.05% | 资金费率 9.51 bps | 5m 持仓变化 0.03% | 建议通知
-- PLAY / PLAYUSDT | 24h 涨跌 -24.05% | 资金费率 9.51 bps | 5m 持仓变化 0.03% | 建议通知
-- CLO / CLOUSDT | 24h 涨跌 -29.21% | 资金费率 2.55 bps | 5m 持仓变化 -0.02% | 建议通知
-- ACU / ACUUSDT | 24h 涨跌 30.02% | 资金费率 0.50 bps | 5m 持仓变化 -0.32% | 建议通知
-- COLLECT / COLLECTUSDT | 24h 涨跌 25.89% | 资金费率 4.25 bps | 5m 持仓变化 -0.02% | 建议通知
-- ICNT / ICNTUSDT | 24h 涨跌 -24.95% | 资金费率 -2.07 bps | 5m 持仓变化 -0.03% | 建议通知
+- PROVE / PROVEUSDT | 24h 涨跌 14.21% | 资金费率 -74.36 bps | 5m 持仓变化 -0.06% | 建议通知
+- STAR / STARUSDT | 24h 涨跌 65.47% | 资金费率 4.51 bps | 5m 持仓变化 -1.44% | 建议通知
+- BTW / BTWUSDT | 24h 涨跌 -36.74% | 资金费率 -9.70 bps | 5m 持仓变化 -0.07% | 建议通知
+- COLLECT / COLLECTUSDT | 24h 涨跌 37.78% | 资金费率 5.56 bps | 5m 持仓变化 0.02% | 建议通知
+- MAGMA / MAGMAUSDT | 24h 涨跌 13.41% | 资金费率 21.64 bps | 5m 持仓变化 0.07% | 建议通知
+- FLUID / FLUIDUSDT | 24h 涨跌 12.73% | 资金费率 -23.62 bps | 5m 持仓变化 -0.23% | 建议通知
+- HOME / HOMEUSDT | 24h 涨跌 -27.90% | 资金费率 0.74 bps | 5m 持仓变化 -0.05% | 建议通知
+- TRIA / TRIAUSDT | 24h 涨跌 22.98% | 资金费率 7.15 bps | 5m 持仓变化 0.63% | 建议通知
 
 ## Alpha 日报
 
 - 官方最新上新关注：Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23
 - Latest Binance News：Binance Will Support JPM, MRVL and ORCL Cash Dividend Distribution via bStocks
-- Latest Activities：Region-Exclusive Referral Rush Round 2: Invite Friends to Share 250,000 USDT in Token Vouchers
+- Latest Activities：January Affiliate Dual-Star Program: 450,000 USDC in Rewards for Affiliates and New Invited Users!
 
 ### 最近 Alpha 上线
 
@@ -79,12 +79,12 @@
 
 ### Latest Activities
 
-- [Region-Exclusive Referral Rush Round 2: Invite Friends to Share 250,000 USDT in Token Vouchers](https://www.binance.com/en/support/announcement/detail/c02f7849259b4085beea0f2ac61db07e)
-  - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region. Fellow Binancians, Referral Rush is back fo…
-- [Hold USD1 to Share 5 Million USD1 Tokens (2027-01-01)](https://www.binance.com/en/support/announcement/detail/633feeaf2f9e4df490be2b70e581bd3c)
-  - Disclaimer: In compliance with MiCA requirements, unauthorized stablecoins are subject to certain restrictions for EEA users. For more information, please click here . This is a g…
-- [Join the Virtual Snowball Game to Share 5,000 USDC in Token Voucher Rewards](https://www.binance.com/en/support/announcement/detail/29c64a54ad6946a6879402c9da19d55b)
-  - This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians, Celebrate the holidays with a fun Virtual Snowball F…
+- [January Affiliate Dual-Star Program: 450,000 USDC in Rewards for Affiliates and New Invited Users!](https://www.binance.com/en/support/announcement/detail/5522c0040e334568a3466d0875c84f53)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance is thrille…
+- [BALLER SQUAD S2: NEW YEAR Is Coming — Team Up, Predict NBA, and Share 50,000 USDT!](https://www.binance.com/en/support/announcement/detail/5f131a9fbacb407490ed1442e2dc2495)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply. Fellow Binancians, Binance Wallet’s basketb…
+- [January Referral Tournament: Invite Friends, Climb the Leaderboard and Earn Up to 1,000 USDC in Token Vouchers](https://www.binance.com/en/support/announcement/detail/3b59c11dd366477682ae4c0dbff3d629)
+  - This is a general announcement. Products and services referred to here may not be available in your region. Terms and conditions apply.&nbsp; Fellow Binancians, Binance is excited…
 
 ## Warnings
 
