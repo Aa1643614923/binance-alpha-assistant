@@ -1,59 +1,59 @@
 # 币安 Alpha 助手日报
 
-- 生成时间：2026-12-30T22:28:28.757174+00:00
+- 生成时间：2026-12-31T02:58:56.296504+00:00
 - 四倍分代币数：8
-- 四倍分 24h 总成交额：659007945.18
+- 四倍分 24h 总成交额：666740052.36
 - 成交额口径：alpha_trade_quote_volume_sum
-- 估算参与人数：80367（按 8200 / 人）
+- 估算参与人数：81310（按 8200 / 人）
 
 ## 四倍分代币
 
-- STRN | Alpha Trade 成交额 652968294.83 | 列表口径 968522.29 | 涨跌 -2.78% | 振幅 9.25% | 估算人数 79630
-- DGAI | Alpha Trade 成交额 2620988.92 | 列表口径 10270302.13 | 涨跌 -0.02% | 振幅 5.08% | 估算人数 320
-- COLLECT | Alpha Trade 成交额 2547022.40 | 列表口径 14600785.79 | 涨跌 27.63% | 振幅 54.63% | 估算人数 311
-- GWEI | Alpha Trade 成交额 375039.34 | 列表口径 1927774.50 | 涨跌 -15.58% | 振幅 19.37% | 估算人数 46
-- ARIA | Alpha Trade 成交额 282823.08 | 列表口径 20451266.28 | 涨跌 -6.96% | 振幅 17.75% | 估算人数 34
-- COAI | Alpha Trade 成交额 131152.28 | 列表口径 1432629.69 | 涨跌 1.54% | 振幅 8.81% | 估算人数 16
-- O | Alpha Trade 成交额 57749.15 | 列表口径 84884.95 | 涨跌 0.13% | 振幅 7.15% | 估算人数 7
-- UB | Alpha Trade 成交额 24875.17 | 列表口径 1983831.00 | 涨跌 5.77% | 振幅 10.17% | 估算人数 3
+- STRN | Alpha Trade 成交额 660370936.48 | 列表口径 931345.84 | 涨跌 1.96% | 振幅 8.97% | 估算人数 80533
+- COLLECT | Alpha Trade 成交额 2810505.94 | 列表口径 15787137.35 | 涨跌 26.04% | 振幅 54.63% | 估算人数 343
+- DGAI | Alpha Trade 成交额 2784071.87 | 列表口径 10373057.70 | 涨跌 0.03% | 振幅 5.08% | 估算人数 340
+- GWEI | Alpha Trade 成交额 359910.86 | 列表口径 1944564.92 | 涨跌 -10.67% | 振幅 18.86% | 估算人数 44
+- ARIA | Alpha Trade 成交额 237761.55 | 列表口径 21701492.68 | 涨跌 -5.64% | 振幅 17.75% | 估算人数 29
+- COAI | Alpha Trade 成交额 104774.64 | 列表口径 1388304.86 | 涨跌 3.38% | 振幅 8.81% | 估算人数 13
+- O | Alpha Trade 成交额 47548.85 | 列表口径 63888.98 | 涨跌 1.81% | 振幅 6.58% | 估算人数 6
+- UB | Alpha Trade 成交额 24542.18 | 列表口径 2031604.87 | 涨跌 6.84% | 振幅 10.49% | 估算人数 3
 
 ## 稳定刷分推荐
 
-- DGAI | 分数 60.00 | Alpha Trade 成交额 2620988.92 | 波动 0.18% | 4h 振幅 1.45% | 审计 LOW
-  - Alpha Trade 24h 成交额 2,620,989，流动性 2,684,202
-  - Alpha 列表口径 24h 成交额 10,270,302
-  - 短周期波动 0.18%
-  - 4h 振幅 1.45%
+- DGAI | 分数 60.00 | Alpha Trade 成交额 2784071.87 | 波动 0.11% | 4h 振幅 0.97% | 审计 LOW
+  - Alpha Trade 24h 成交额 2,784,072，流动性 2,685,265
+  - Alpha 列表口径 24h 成交额 10,373,058
+  - 短周期波动 0.11%
+  - 4h 振幅 0.97%
   - 审计风险 LOW
-- STRN | 分数 52.37 | Alpha Trade 成交额 652968294.83 | 波动 0.29% | 4h 振幅 4.31% | 审计 MID
-  - Alpha Trade 24h 成交额 652,968,295，流动性 1,130,036
-  - Alpha 列表口径 24h 成交额 968,522
-  - 短周期波动 0.29%
-  - 4h 振幅 4.31%
+- STRN | 分数 50.06 | Alpha Trade 成交额 660370936.48 | 波动 0.30% | 4h 振幅 3.44% | 审计 MID
+  - Alpha Trade 24h 成交额 660,370,936，流动性 1,136,942
+  - Alpha 列表口径 24h 成交额 931,346
+  - 短周期波动 0.30%
+  - 4h 振幅 3.44%
   - 审计风险 MID
-- COLLECT | 分数 42.63 | Alpha Trade 成交额 2547022.40 | 波动 0.66% | 4h 振幅 5.66% | 审计 LOW
-  - Alpha Trade 24h 成交额 2,547,022，流动性 2,500,239
-  - Alpha 列表口径 24h 成交额 14,600,786
-  - 短周期波动 0.66%
-  - 4h 振幅 5.66%
+- COLLECT | 分数 42.75 | Alpha Trade 成交额 2810505.94 | 波动 0.53% | 4h 振幅 6.04% | 审计 LOW
+  - Alpha Trade 24h 成交额 2,810,506，流动性 2,511,387
+  - Alpha 列表口径 24h 成交额 15,787,137
+  - 短周期波动 0.53%
+  - 4h 振幅 6.04%
   - 审计风险 LOW
 
 ## Alpha 合约异动
 
 - 可映射 U 本位合约数：229
-- MAGMA / MAGMAUSDT | 24h 涨跌 2.22% | 资金费率 42.01 bps | 5m 持仓变化 0.31% | 建议通知
-- TRUTH / TRUTHUSDT | 24h 涨跌 -9.51% | 资金费率 31.03 bps | 5m 持仓变化 0.21% | 建议通知
-- PLAY / PLAYUSDT | 24h 涨跌 -31.56% | 资金费率 8.57 bps | 5m 持仓变化 0.07% | 建议通知
-- PLAY / PLAYUSDT | 24h 涨跌 -31.56% | 资金费率 8.57 bps | 5m 持仓变化 0.07% | 建议通知
-- ACU / ACUUSDT | 24h 涨跌 36.28% | 资金费率 0.50 bps | 5m 持仓变化 0.03% | 建议通知
-- BTW / BTWUSDT | 24h 涨跌 -12.99% | 资金费率 -18.89 bps | 5m 持仓变化 0.08% | 建议通知
-- CLO / CLOUSDT | 24h 涨跌 -29.39% | 资金费率 2.40 bps | 5m 持仓变化 -0.02% | 建议通知
-- COLLECT / COLLECTUSDT | 24h 涨跌 27.52% | 资金费率 4.40 bps | 5m 持仓变化 0.01% | 建议通知
+- PROVE / PROVEUSDT | 24h 涨跌 35.77% | 资金费率 -171.64 bps | 5m 持仓变化 0.12% | 建议通知
+- BTW / BTWUSDT | 24h 涨跌 -16.96% | 资金费率 -26.14 bps | 5m 持仓变化 0.30% | 建议通知
+- PLAY / PLAYUSDT | 24h 涨跌 -24.05% | 资金费率 9.51 bps | 5m 持仓变化 0.03% | 建议通知
+- PLAY / PLAYUSDT | 24h 涨跌 -24.05% | 资金费率 9.51 bps | 5m 持仓变化 0.03% | 建议通知
+- CLO / CLOUSDT | 24h 涨跌 -29.21% | 资金费率 2.55 bps | 5m 持仓变化 -0.02% | 建议通知
+- ACU / ACUUSDT | 24h 涨跌 30.02% | 资金费率 0.50 bps | 5m 持仓变化 -0.32% | 建议通知
+- COLLECT / COLLECTUSDT | 24h 涨跌 25.89% | 资金费率 4.25 bps | 5m 持仓变化 -0.02% | 建议通知
+- ICNT / ICNTUSDT | 24h 涨跌 -24.95% | 资金费率 -2.07 bps | 5m 持仓变化 -0.03% | 建议通知
 
 ## Alpha 日报
 
 - 官方最新上新关注：Binance Will Add 3 bStocks Tokenized Securities as Collateral Assets - 2026-12-23
-- Latest Binance News：Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-12-30)
+- Latest Binance News：Binance Will Support JPM, MRVL and ORCL Cash Dividend Distribution via bStocks
 - Latest Activities：Region-Exclusive Referral Rush Round 2: Invite Friends to Share 250,000 USDT in Token Vouchers
 
 ### 最近 Alpha 上线
@@ -70,12 +70,12 @@
 
 ### Latest Binance News
 
+- [Binance Will Support JPM, MRVL and ORCL Cash Dividend Distribution via bStocks](https://www.binance.com/en/support/announcement/detail/3643d1b440eb43fda8160d2917d2e68e)
+  - This is a general announcement. Products and services referred to here may not be available in your region. bStocks are offered through an Approved Prospectus in the ADGM and are…
 - [Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-12-30)](https://www.binance.com/en/support/announcement/detail/e6522ed201a14c61a3d69509605ef449)
   - This is a general announcement and marketing communication. Products and services referred to here may not be available in your region.&nbsp; Fellow Binancians,&nbsp; Binance Earn…
 - [Binance Updates Interest Rebate Program for Institutional Loans](https://www.binance.com/en/support/announcement/detail/cc35580d8c444ffbb7d65eff6383e5ed)
   - This is a general announcement. Products and services referred to here may not be available in your region. Fellow Binancians, Binance is introducing an updated Interest Rebate Pr…
-- [Binance Will Support Potential Excise Distribution for EWY, EWZ, EWZS, EWT, EWJ, IWM, SOXX, IGV, ARTY, SMH, SQQQ, TQQQ, UVXY, SPY via bStocks](https://www.binance.com/en/support/announcement/detail/3f7de2456e69446da2d40a470b86956b)
-  - This is a general announcement. Products and services referred to here may not be available in your region. bStocks are offered through an Approved Prospectus in the ADGM and are…
 
 ### Latest Activities
 
